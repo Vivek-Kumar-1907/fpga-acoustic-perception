@@ -14,9 +14,9 @@ EE2000 Signal Processing — Team 12 — final project. A Real Digital **Boolean
 
 | | What it answers | Shown on |
 |---|---|---|
-| 🎵 **P1 — Note detection** | *Which musical note is playing?* (`A4`, `C#3`, …) | 7-seg display 0 + UART |
-| 🔊 **P2 — Sound recognition** | *What kind of sound is this?* clap / running water / crumpling paper / unknown | 7-seg display 1 + UART |
-| 🧭 **P4 — Direction finding** | *Where did that clap come from?* (GCC-PHAT TDOA, ±60°) | UART + desktop dial |
+|  **P1 — Note detection** | *Which musical note is playing?* (`A4`, `C#3`, …) | 7-seg display 0 + UART |
+|  **P2 — Sound recognition** | *What kind of sound is this?* clap / running water / crumpling paper / unknown | 7-seg display 1 + UART |
+|  **P4 — Direction finding** | *Where did that clap come from?* (GCC-PHAT TDOA, ±60°) | UART + desktop dial |
 
 Everything — framing, windowing, FFT, feature extraction, classification, peak picking,
 cross-correlation — runs **on the FPGA**. The PC only draws the dashboard.
