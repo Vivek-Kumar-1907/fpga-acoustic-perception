@@ -1,0 +1,24 @@
+# Source archive (contents are committed instead)
+fpr-12.zip
+
+# AI usage logs / brief (kept out of this repo for now)
+ai_logs/
+ai_log_brief.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+sp_proj/
+venv/
+.venv/
+
+# Vivado
+vivado/
+*.jou
+*.log
+*.str
+.Xil/
+xsim.dir/
+*.wdb
+*.pb
+*.wcfg.bak

@@ -1,0 +1,6 @@
+a440  float:   439.920 Hz    A4   -0.32 cents
+a440  fixed:   439.920 Hz    A4   -0.32 cents
+e2    float:    82.441 Hz    E2   +0.72 cents
+e2    fixed:    82.441 Hz    E2   +0.72 cents
+mix3  float:   445.312 Hz    A4  +20.78 cents
+mix3  fixed:   445.313 Hz    A4  +20.78 cents

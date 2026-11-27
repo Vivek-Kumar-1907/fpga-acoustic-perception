@@ -1,0 +1,1055 @@
+Reading /dev/ttyUSB1 at 115200 baud. The FPGA classifies; this only displays. Ctrl+C to stop.
+[   0.08s] note -    82.0 Hz  bin    7  pow 000000002E2A2D22  SILENT
+[   0.08s] silence       d=[ 80.55  23.44  38.28] rms=0.0018  raw=silence
+[   0.16s] note -    46.9 Hz  bin    4  pow 0000000017DAED20  SILENT
+[   0.24s] note -    46.9 Hz  bin    4  pow 000000001D717AA8  SILENT
+[   0.34s] note -    46.9 Hz  bin    4  pow 0000000018435BE9  SILENT
+[   0.34s] silence       d=[ 78.42  23.82  37.38] rms=0.0017  raw=silence
+[   0.42s] note -    46.9 Hz  bin    4  pow 000000000AD49022  SILENT
+[   0.50s] note -    70.3 Hz  bin    6  pow 00000000223958D1  SILENT
+[   0.59s] note -    70.3 Hz  bin    6  pow 0000000021C468C2  SILENT
+[   0.59s] silence       d=[ 78.71  24.18  36.57] rms=0.0014  raw=silence
+[   0.67s] note -    46.9 Hz  bin    4  pow 000000002534B675  SILENT
+[   0.75s] note -    105.5 Hz  bin    9  pow 000000000C793E0D  SILENT
+[   0.85s] note -    70.3 Hz  bin    6  pow 00000000082DB085  SILENT
+[   0.85s] silence       d=[ 73.77  20.89  31.68] rms=0.0017  raw=silence
+[   0.93s] note -    58.6 Hz  bin    5  pow 000000003DCE1CB5  SILENT
+[   1.01s] note -    70.3 Hz  bin    6  pow 000000001629B308  SILENT
+[   1.10s] note -    82.0 Hz  bin    7  pow 000000000AB71639  SILENT
+[   1.10s] silence       d=[ 71.19  20.25  30.62] rms=0.0020  raw=silence
+[   1.18s] note -    58.6 Hz  bin    5  pow 000000003A3AE710  SILENT
+[   1.26s] note -    152.3 Hz  bin   13  pow 000000007873E151  SILENT
+[   1.36s] note -    269.5 Hz  bin   23  pow 0000000101D8F1C5  SILENT
+[   1.36s] silence       d=[ 69.25  23.19  35.65] rms=0.0021  raw=silence
+[   1.44s] note -    128.9 Hz  bin   11  pow 00000000641F7845  SILENT
+[   1.52s] note -    70.3 Hz  bin    6  pow 0000000041A2FA62  SILENT
+[   1.62s] note -    70.3 Hz  bin    6  pow 00000000DB481E05  SILENT
+[   1.62s] silence       d=[ 68.64  24.90  41.01] rms=0.0064  raw=silence
+[   1.70s] note -    70.3 Hz  bin    6  pow 00000000799C61E2  SILENT
+[   1.78s] note -    70.3 Hz  bin    6  pow 00000001073887D0  SILENT
+[   1.87s] note -    70.3 Hz  bin    6  pow 0000000070858A21  SILENT
+[   1.87s] silence       d=[ 69.38  31.53  47.06] rms=0.0103  raw=silence
+[   1.95s] note -    70.3 Hz  bin    6  pow 00000000345CD40D  SILENT
+[   2.03s] note -    70.3 Hz  bin    6  pow 000000005C525DF2  SILENT
+[   2.13s] note -    70.3 Hz  bin    6  pow 0000000074C36B81  SILENT
+[   2.13s] silence       d=[ 72.95  33.07  48.62] rms=0.0112  raw=silence
+[   2.21s] note -    82.0 Hz  bin    7  pow 0000000018DC8475  SILENT
+[   2.29s] note -    70.3 Hz  bin    6  pow 000000000A966654  SILENT
+[   2.38s] note -    46.9 Hz  bin    4  pow 000000000ACA3762  SILENT
+[   2.38s] silence       d=[ 69.07  30.09  43.63] rms=0.0106  raw=silence
+[   2.46s] note -    82.0 Hz  bin    7  pow 000000000C27942D  SILENT
+[   2.54s] note -    58.6 Hz  bin    5  pow 000000000D3ED3C2  SILENT
+[   2.64s] note -    46.9 Hz  bin    4  pow 00000000E6C8B5ED  SILENT
+[   2.64s] silence       d=[ 67.00  28.45  41.09] rms=0.0095  raw=silence
+[   2.72s] note -    58.6 Hz  bin    5  pow 0000000034B7A6F5  SILENT
+[   2.80s] note -    152.3 Hz  bin   13  pow 00000001304E6BA1  SILENT
+[   2.90s] note -    257.8 Hz  bin   22  pow 000000015BB9434A  SILENT
+[   2.90s] silence       d=[ 59.88  27.07  42.02] rms=0.0090  raw=silence
+[   2.98s] note -    257.8 Hz  bin   22  pow 00000000FE5A0764  SILENT
+[   3.06s] note -    269.5 Hz  bin   23  pow 000000002FA6C25D  SILENT
+[   3.15s] note -    293.0 Hz  bin   25  pow 000000004714A725  SILENT
+[   3.15s] silence       d=[ 54.30  26.79  42.80] rms=0.0122  raw=unknown
+[   3.23s] note -    269.5 Hz  bin   23  pow 000000013C7C9648  SILENT
+[   3.31s] note -    457.0 Hz  bin   39  pow 00000009433DF95A  SILENT
+[   3.41s] note -    164.1 Hz  bin   14  pow 00000003606AB4B4  SILENT
+[   3.41s] unknown       d=[ 62.53  35.21  48.69] rms=0.0133  raw=unknown
+[   3.49s] note -    293.0 Hz  bin   25  pow 0000000BEDC8FABA  SILENT
+[   3.57s] note -    421.9 Hz  bin   36  pow 0000000247BE0614  SILENT
+[   3.66s] note -    152.3 Hz  bin   13  pow 00000000C6590D82  SILENT
+[   3.66s] unknown       d=[ 71.00  34.44  46.06] rms=0.0139  raw=unknown
+[   3.74s] note -    281.3 Hz  bin   24  pow 00000000BB617CD5  SILENT
+[   3.82s] note -    105.5 Hz  bin    9  pow 000000002836EDC1  SILENT
+[   3.92s] note -    550.8 Hz  bin   47  pow 00000007014EBA54  SILENT
+[   3.92s] unknown       d=[ 70.80  30.86  43.22] rms=0.0142  raw=unknown
+[   4.00s] note -    597.7 Hz  bin   51  pow 00000005992C4385  SILENT
+[   4.08s] note -    93.8 Hz  bin    8  pow 00000000092F977D  SILENT
+[   4.18s] note -    82.0 Hz  bin    7  pow 000000000F145965  SILENT
+[   4.18s] unknown       d=[ 69.70  32.04  43.58] rms=0.0125  raw=unknown
+[   4.26s] note -    164.1 Hz  bin   14  pow 0000000018B1D8D4  SILENT
+[   4.34s] note -    398.4 Hz  bin   34  pow 00000006C77E6FC1  SILENT
+[   4.43s] note -    398.4 Hz  bin   34  pow 000000003927817D  SILENT
+[   4.43s] unknown       d=[ 65.19  29.52  43.56] rms=0.0116  raw=silence
+[   4.51s] note -    421.9 Hz  bin   36  pow 00000004A5124FB2  SILENT
+[   4.59s] note -    410.2 Hz  bin   35  pow 000000007D8A4520  SILENT
+[   4.69s] note -    93.8 Hz  bin    8  pow 000000004E616E7D  SILENT
+[   4.69s] silence       d=[ 67.25  31.40  46.19] rms=0.0109  raw=silence
+[   4.77s] note -    421.9 Hz  bin   36  pow 00000002A2FBA35D  SILENT
+[   4.85s] note -    93.8 Hz  bin    8  pow 0000000013D49D52  SILENT
+[   4.94s] note -    93.8 Hz  bin    8  pow 000000004EF74A6D  SILENT
+[   4.94s] silence       d=[ 70.42  29.80  45.60] rms=0.0108  raw=silence
+[   5.02s] note -    128.9 Hz  bin   11  pow 00000001C298E342  SILENT
+[   5.10s] note -    117.2 Hz  bin   10  pow 00000001EF7B0089  SILENT
+[   5.20s] note -    386.7 Hz  bin   33  pow 000000029654A661  SILENT
+[   5.20s] silence       d=[ 77.32  32.62  47.39] rms=0.0131  raw=unknown
+[   5.28s] note -    257.8 Hz  bin   22  pow 00000001C8EDA001  SILENT
+[   5.36s] note -    375.0 Hz  bin   32  pow 0000000158DD13DD  SILENT
+[   5.46s] note -    117.2 Hz  bin   10  pow 00000001B3580234  SILENT
+[   5.46s] unknown       d=[ 77.83  34.24  48.34] rms=0.0142  raw=unknown
+[   5.54s] note -    117.2 Hz  bin   10  pow 00000002FAE268FD  SILENT
+[   5.62s] note -    117.2 Hz  bin   10  pow 0000000229CA9DCA  SILENT
+[   5.71s] note -    375.0 Hz  bin   32  pow 000000029D61702A  SILENT
+[   5.71s] unknown       d=[ 79.52  36.35  49.66] rms=0.0126  raw=unknown
+[   5.79s] note -    351.6 Hz  bin   30  pow 0000000206B81381  SILENT
+[   5.87s] note -    363.3 Hz  bin   31  pow 0000000AD5A21AD1  SILENT
+[   5.97s] note -    585.9 Hz  bin   50  pow 0000000339D7F221  SILENT
+[   5.97s] unknown       d=[ 85.85  38.78  52.09] rms=0.0138  raw=unknown
+[   6.05s] note -    117.2 Hz  bin   10  pow 0000000014962712  SILENT
+[   6.13s] note -    597.7 Hz  bin   51  pow 000000022C8FD690  SILENT
+[   6.22s] note -    117.2 Hz  bin   10  pow 0000000030AFA4C2  SILENT
+[   6.22s] unknown       d=[ 83.24  36.71  51.37] rms=0.0142  raw=unknown
+[   6.30s] note -    152.3 Hz  bin   13  pow 000000007A74DEA9  SILENT
+[   6.38s] note -    152.3 Hz  bin   13  pow 0000000452B33F50  SILENT
+[   6.48s] note -    164.1 Hz  bin   14  pow 000000002AD30069  SILENT
+[   6.48s] unknown       d=[ 78.85  34.75  51.60] rms=0.0122  raw=unknown
+[   6.56s] note -    58.6 Hz  bin    5  pow 00000000020D7BD9  SILENT
+[   6.64s] note -    46.9 Hz  bin    4  pow 0000000005AC77B4  SILENT
+[   6.74s] note -    93.8 Hz  bin    8  pow 0000000006EBF6C9  SILENT
+[   6.74s] unknown       d=[ 68.30  32.65  50.28] rms=0.0101  raw=silence
+[   6.82s] note -    187.5 Hz  bin   16  pow 0000000006F042A5  SILENT
+[   6.90s] note -    679.7 Hz  bin   58  pow 000000029BE70CB1  SILENT
+[   6.99s] note -    386.7 Hz  bin   33  pow 000000027C935C80  SILENT
+[   6.99s] silence       d=[ 62.95  31.02  48.23] rms=0.0110  raw=silence
+[   7.07s] note -    70.3 Hz  bin    6  pow 00000000120EF50D  SILENT
+[   7.15s] note -    269.5 Hz  bin   23  pow 000000015E881595  SILENT
+[   7.25s] note -    128.9 Hz  bin   11  pow 000000002280C5D1  SILENT
+[   7.25s] silence       d=[ 63.61  29.32  47.08] rms=0.0110  raw=silence
+[   7.33s] note -    433.6 Hz  bin   37  pow 00000002C3D2B4E9  SILENT
+[   7.41s] note -    269.5 Hz  bin   23  pow 000000040AC55E08  SILENT
+[   7.50s] note -    398.4 Hz  bin   34  pow 0000000B0CB08512  SILENT
+[   7.50s] silence       d=[ 65.94  32.90  48.35] rms=0.0115  raw=silence
+[   7.58s] note -    386.7 Hz  bin   33  pow 00000005A6EF12C5  SILENT
+[   7.66s] note -    386.7 Hz  bin   33  pow 00000004975E2DF4  SILENT
+[   7.76s] note -    117.2 Hz  bin   10  pow 000000000E29F4E9  SILENT
+[   7.76s] silence       d=[ 79.94  34.30  46.53] rms=0.0135  raw=unknown
+[   7.84s] note -    421.9 Hz  bin   36  pow 00000002EDB4886D  SILENT
+[   7.92s] note -    128.9 Hz  bin   11  pow 000000002DB7AC9A  SILENT
+[   8.02s] note -    644.5 Hz  bin   55  pow 00000002435288E4  SILENT
+[   8.02s] unknown       d=[ 79.69  33.60  47.75] rms=0.0146  raw=unknown
+[   8.10s] note -    632.8 Hz  bin   54  pow 00000001165DCE79  SILENT
+[   8.18s] note -    128.9 Hz  bin   11  pow 000000003D12C864  SILENT
+[   8.27s] note -    269.5 Hz  bin   23  pow 00000001A50C6108  SILENT
+[   8.27s] unknown       d=[ 81.44  36.30  49.16] rms=0.0122  raw=unknown
+[   8.35s] note -    164.1 Hz  bin   14  pow 00000000B28878B5  SILENT
+[   8.43s] note -    58.6 Hz  bin    5  pow 00000000087E1DA8  SILENT
+[   8.53s] note -    70.3 Hz  bin    6  pow 000000000D313B3D  SILENT
+[   8.53s] unknown       d=[ 71.69  32.65  47.12] rms=0.0109  raw=silence
+[   8.61s] note -    70.3 Hz  bin    6  pow 0000000008B0FB11  SILENT
+[   8.69s] note -    93.8 Hz  bin    8  pow 00000000033E42A5  SILENT
+[   8.78s] note -    70.3 Hz  bin    6  pow 000000001B40B302  SILENT
+[   8.78s] silence       d=[ 64.90  29.65  45.47] rms=0.0089  raw=silence
+[   8.86s] note -    70.3 Hz  bin    6  pow 000000000E451290  SILENT
+[   8.94s] note -    58.6 Hz  bin    5  pow 00000000087823C4  SILENT
+[   9.04s] note -    70.3 Hz  bin    6  pow 0000000015A5A622  SILENT
+[   9.04s] silence       d=[ 69.15  23.67  37.57] rms=0.0038  raw=silence
+[   9.12s] note -    82.0 Hz  bin    7  pow 0000000025E3E7D9  SILENT
+[   9.20s] note -    46.9 Hz  bin    4  pow 00000000053E4DF4  SILENT
+[   9.30s] note -    46.9 Hz  bin    4  pow 00000000189EFAAD  SILENT
+[   9.30s] silence       d=[ 74.75  19.44  34.44] rms=0.0070  raw=silence
+[   9.38s] note -    70.3 Hz  bin    6  pow 000000006AD74D4D  SILENT
+[   9.46s] note -    82.0 Hz  bin    7  pow 000000003784675A  SILENT
+[   9.55s] note -    93.8 Hz  bin    8  pow 000000000D7FAE15  SILENT
+[   9.55s] silence       d=[ 68.35  21.77  35.09] rms=0.0116  raw=silence
+[   9.63s] note -    70.3 Hz  bin    6  pow 0000000016133605  SILENT
+[   9.71s] note -    105.5 Hz  bin    9  pow 0000000006B51008  SILENT
+[   9.81s] note -    117.2 Hz  bin   10  pow 0000000008914FE4  SILENT
+[   9.81s] silence       d=[ 68.83  21.86  34.90] rms=0.0120  raw=water_flow
+[   9.89s] note -    105.5 Hz  bin    9  pow 0000000254414A40  SILENT
+[   9.97s] note -    105.5 Hz  bin    9  pow 000000009609CBA5  SILENT
+[  10.06s] note -    105.5 Hz  bin    9  pow 00000000C884A25D  SILENT
+[  10.06s] water_flow    d=[ 64.15  23.72  37.72] rms=0.0136  raw=water_flow
+[  10.14s] note -    105.5 Hz  bin    9  pow 00000000A490BE6D  SILENT
+[  10.22s] note -    82.0 Hz  bin    7  pow 00000000A820E4ED  SILENT
+[  10.32s] note -    70.3 Hz  bin    6  pow 0000000168931642  SILENT
+[  10.32s] water_flow    d=[ 60.77  24.20  39.33] rms=0.0136  raw=unknown
+[  10.40s] note -    70.3 Hz  bin    6  pow 000000007157E4E1  SILENT
+[  10.48s] note -    70.3 Hz  bin    6  pow 000000023DF77321  SILENT
+[  10.58s] note -    105.5 Hz  bin    9  pow 0000000442532CA8  SILENT
+[  10.58s] water_flow    d=[ 53.70  37.97  46.79] rms=0.0117  raw=silence
+[  10.66s] note -    70.3 Hz  bin    6  pow 00000001F8602A69  SILENT
+[  10.74s] note -    93.8 Hz  bin    8  pow 000000008CA606B1  SILENT
+[  10.83s] note -    70.3 Hz  bin    6  pow 0000000040D00E61  SILENT
+[  10.83s] water_flow    d=[ 70.14  46.18  42.67] rms=0.0135  raw=paper_crumble
+[  10.91s] note -    6457.0 Hz  bin  551  pow 000000003BCCED11  SILENT
+[  10.99s] note -    70.3 Hz  bin    6  pow 0000000020030D15  SILENT
+[  11.09s] note -    1863.3 Hz  bin  159  pow 000000001D72C7A1  SILENT
+[  11.09s] paper_crumble d=[ 70.15  42.57  32.40] rms=0.0141  raw=paper_crumble
+[  11.17s] note -    7582.0 Hz  bin  647  pow 0000000097C9D921  SILENT
+[  11.25s] note -    105.5 Hz  bin    9  pow 00000000F490BF3A  SILENT
+[  11.34s] note -    105.5 Hz  bin    9  pow 00000001166C6929  SILENT
+[  11.34s] paper_crumble d=[ 70.93  43.26  30.87] rms=0.0140  raw=paper_crumble
+[  11.42s] note -    105.5 Hz  bin    9  pow 00000005D7F3092D  SILENT
+[  11.50s] note -    105.5 Hz  bin    9  pow 0000000119A41D85  SILENT
+[  11.60s] note -    386.7 Hz  bin   33  pow 000000030A71AF40  SILENT
+[  11.60s] paper_crumble d=[ 59.23  35.91  36.77] rms=0.0137  raw=unknown
+[  11.68s] note -    93.8 Hz  bin    8  pow 00000000728A5891  SILENT
+[  11.76s] note -    93.8 Hz  bin    8  pow 000000001E0FB46A  SILENT
+[  11.86s] note -    93.8 Hz  bin    8  pow 00000000CF768F35  SILENT
+[  11.86s] unknown       d=[ 54.76  29.31  42.01] rms=0.0134  raw=unknown
+[  11.94s] note -    46.9 Hz  bin    4  pow 000000000F057F02  SILENT
+[  12.02s] note -    82.0 Hz  bin    7  pow 000000003AFF24FA  SILENT
+[  12.11s] note -    46.9 Hz  bin    4  pow 000000002B0C7CB2  SILENT
+[  12.11s] unknown       d=[ 64.27  28.38  43.61] rms=0.0123  raw=unknown
+[  12.19s] note -    46.9 Hz  bin    4  pow 00000000294459E2  SILENT
+[  12.27s] note -    46.9 Hz  bin    4  pow 00000000E3257B50  SILENT
+[  12.37s] note -    46.9 Hz  bin    4  pow 000000004AC4D17A  SILENT
+[  12.37s] unknown       d=[ 64.93  29.87  44.38] rms=0.0111  raw=silence
+[  12.45s] note -    46.9 Hz  bin    4  pow 0000000050EF6A69  SILENT
+[  12.53s] note -    70.3 Hz  bin    6  pow 0000000061A77BB9  SILENT
+[  12.62s] note -    46.9 Hz  bin    4  pow 000000000CFA3AED  SILENT
+[  12.62s] silence       d=[ 66.49  27.18  39.42] rms=0.0113  raw=silence
+[  12.70s] note -    257.8 Hz  bin   22  pow 00000001CDD62572  SILENT
+[  12.78s] note -    375.0 Hz  bin   32  pow 00000003F7F17F0D  SILENT
+[  12.88s] note -    410.2 Hz  bin   35  pow 00000003CA12729A  SILENT
+[  12.88s] silence       d=[ 56.35  31.10  46.11] rms=0.0118  raw=silence
+[  12.96s] note -    257.8 Hz  bin   22  pow 00000000A95D57E1  SILENT
+[  13.04s] note -    93.8 Hz  bin    8  pow 000000004F8AAD62  SILENT
+[  13.14s] note -    117.2 Hz  bin   10  pow 00000003C30C8ED5  SILENT
+[  13.14s] silence       d=[ 62.74  36.49  52.77] rms=0.0123  raw=unknown
+[  13.22s] note -    550.8 Hz  bin   47  pow 00000002DF103755  SILENT
+[  13.30s] note -    257.8 Hz  bin   22  pow 000000058620FEE1  SILENT
+[  13.39s] note -    105.5 Hz  bin    9  pow 000000038E26034A  SILENT
+[  13.39s] unknown       d=[ 71.26  47.91  57.30] rms=0.0144  raw=unknown
+[  13.47s] note -    105.5 Hz  bin    9  pow 0000000214F6CD69  SILENT
+[  13.55s] note -    375.0 Hz  bin   32  pow 00000006460AD7BA  SILENT
+[  13.65s] note -    117.2 Hz  bin   10  pow 0000000048745361  SILENT
+[  13.65s] unknown       d=[ 81.82  47.19  55.66] rms=0.0137  raw=unknown
+[  13.73s] note -    46.9 Hz  bin    4  pow 000000000B2A5B45  SILENT
+[  13.81s] note -    46.9 Hz  bin    4  pow 0000000021398AD4  SILENT
+[  13.90s] note -    46.9 Hz  bin    4  pow 000000003EDCB34A  SILENT
+[  13.90s] unknown       d=[ 61.38  44.33  56.54] rms=0.0121  raw=unknown
+[  13.98s] note -    46.9 Hz  bin    4  pow 000000001B3D3088  SILENT
+[  14.06s] note -    58.6 Hz  bin    5  pow 0000000014179391  SILENT
+[  14.16s] note -    257.8 Hz  bin   22  pow 0000000008951799  SILENT
+[  14.16s] unknown       d=[ 50.39  33.76  49.48] rms=0.0123  raw=unknown
+[  14.24s] note -    70.3 Hz  bin    6  pow 000000000F95DABD  SILENT
+[  14.32s] note -    70.3 Hz  bin    6  pow 00000000201B6AC2  SILENT
+[  14.42s] note -    58.6 Hz  bin    5  pow 00000000183D68FD  SILENT
+[  14.42s] unknown       d=[ 59.92  24.04  38.67] rms=0.0113  raw=silence
+[  14.50s] note -    82.0 Hz  bin    7  pow 0000000008A4120A  SILENT
+[  14.58s] note -    58.6 Hz  bin    5  pow 0000000013A00C48  SILENT
+[  14.67s] note -    46.9 Hz  bin    4  pow 000000000E3D32A4  SILENT
+[  14.67s] silence       d=[ 72.04  21.51  35.37] rms=0.0090  raw=silence
+[  14.75s] note -    210.9 Hz  bin   18  pow 00000000249E3DA9  SILENT
+[  14.83s] note -    375.0 Hz  bin   32  pow 00000006154DFCAD  SILENT
+[  14.93s] note -    117.2 Hz  bin   10  pow 00000003D67CABC2  SILENT
+[  14.93s] silence       d=[ 57.29  24.55  39.68] rms=0.0087  raw=silence
+[  15.01s] note -    808.6 Hz  bin   69  pow 000000013BA2B549  SILENT
+[  15.09s] note -    117.2 Hz  bin   10  pow 0000000044A8C084  SILENT
+[  15.18s] note -    105.5 Hz  bin    9  pow 000000012A5498A1  SILENT
+[  15.18s] silence       d=[ 56.36  31.87  47.65] rms=0.0101  raw=silence
+[  15.26s] note -    93.8 Hz  bin    8  pow 00000000269FFEB2  SILENT
+[  15.34s] note -    70.3 Hz  bin    6  pow 0000000009D57321  SILENT
+[  15.44s] note -    46.9 Hz  bin    4  pow 000000000960BD01  SILENT
+[  15.44s] silence       d=[ 57.05  32.24  47.00] rms=0.0116  raw=silence
+[  15.52s] note -    46.9 Hz  bin    4  pow 000000001BBF7244  SILENT
+[  15.60s] note -    46.9 Hz  bin    4  pow 000000001DEFE145  SILENT
+[  15.70s] note -    70.3 Hz  bin    6  pow 000000001B3BF872  SILENT
+[  15.70s] silence       d=[ 56.85  32.35  47.01] rms=0.0121  raw=unknown
+[  15.78s] note -    46.9 Hz  bin    4  pow 000000000809DB59  SILENT
+[  15.86s] note -    46.9 Hz  bin    4  pow 00000000259A3E0A  SILENT
+[  15.95s] note -    46.9 Hz  bin    4  pow 000000002164BA6A  SILENT
+[  15.95s] silence       d=[ 59.74  22.51  36.76] rms=0.0099  raw=silence
+[  16.03s] note -    70.3 Hz  bin    6  pow 0000000021152B40  SILENT
+[  16.11s] note -    70.3 Hz  bin    6  pow 0000000017620A7D  SILENT
+[  16.21s] note -    70.3 Hz  bin    6  pow 000000000C23E4B4  SILENT
+[  16.21s] silence       d=[ 75.14  21.65  36.17] rms=0.0047  raw=silence
+[  16.29s] note -    70.3 Hz  bin    6  pow 000000000A5DEEA0  SILENT
+[  16.37s] note -    726.6 Hz  bin   62  pow 00000007DEA90804  SILENT
+[  16.46s] note -    539.1 Hz  bin   46  pow 000000007B631629  SILENT
+[  16.46s] silence       d=[ 51.82  21.89  35.26] rms=0.0070  raw=silence
+[  16.54s] note -    199.2 Hz  bin   17  pow 000000000CA65D9A  SILENT
+[  16.62s] note -    539.1 Hz  bin   46  pow 0000000A4AE5E9A4  SILENT
+[  16.72s] note -    539.1 Hz  bin   46  pow 00000000870F172A  SILENT
+[  16.72s] silence       d=[ 37.34  36.53  47.42] rms=0.0111  raw=silence
+[  16.80s] note -    46.9 Hz  bin    4  pow 0000000014853539  SILENT
+[  16.88s] note -    117.2 Hz  bin   10  pow 000000057F327182  SILENT
+[  16.98s] note -    539.1 Hz  bin   46  pow 0000000023B85165  SILENT
+[  16.98s] clap EVENT    d=[ 46.29  49.14  54.58] rms=0.0126
+[  17.06s] note -    117.2 Hz  bin   10  pow 00000004548E2D1D  SILENT
+[  17.14s] note -    539.1 Hz  bin   46  pow 00000005A7103164  SILENT
+[  17.23s] note -    539.1 Hz  bin   46  pow 0000000041CF5ECA  SILENT
+[  17.23s] clap          d=[ 62.01  62.97  59.71] rms=0.0152  raw=unknown
+[  17.31s] note -    539.1 Hz  bin   46  pow 000000148949E80D  SILENT
+[  17.39s] note -    539.1 Hz  bin   46  pow 00000001214095E8  SILENT
+[  17.49s] note -    46.9 Hz  bin    4  pow 000000002E79C680  SILENT
+[  17.49s] clap          d=[ 66.85  74.30  66.87] rms=0.0171  raw=clap
+[  17.57s] note -    70.3 Hz  bin    6  pow 000000001356E1E5  SILENT
+[  17.65s] note -    46.9 Hz  bin    4  pow 000000000F34537A  SILENT
+[  17.74s] note -    82.0 Hz  bin    7  pow 000000000721180A  SILENT
+[  17.74s] clap          d=[ 49.17  65.81  65.64] rms=0.0145  raw=clap
+[  17.82s] note -    70.3 Hz  bin    6  pow 000000000C41B7A1  SILENT
+[  17.90s] note -    82.0 Hz  bin    7  pow 000000000D0F5A61  SILENT
+[  18.00s] note -    46.9 Hz  bin    4  pow 0000000031AB6669  SILENT
+[  18.00s] clap EVENT    d=[ 35.15  48.34  56.40] rms=0.0135
+[  18.08s] note -    82.0 Hz  bin    7  pow 000000000C80A935  SILENT
+[  18.16s] note -    93.8 Hz  bin    8  pow 0000000010F61305  SILENT
+[  18.26s] note -    58.6 Hz  bin    5  pow 0000000012FEDA5A  SILENT
+[  18.26s] clap          d=[ 58.73  17.16  31.32] rms=0.0084  raw=silence
+[  18.34s] note -    105.5 Hz  bin    9  pow 00000000659802C5  SILENT
+[  18.42s] note -    480.5 Hz  bin   41  pow 00000000F5AE44D1  SILENT
+[  18.51s] note -    93.8 Hz  bin    8  pow 00000000574831D0  SILENT
+[  18.51s] clap          d=[ 64.79  20.85  34.97] rms=0.0037  raw=silence
+[  18.59s] note -    93.8 Hz  bin    8  pow 000000002721C651  SILENT
+[  18.67s] note -    93.8 Hz  bin    8  pow 000000000CEBAC8D  SILENT
+[  18.77s] note -    93.8 Hz  bin    8  pow 00000000089E3A79  SILENT
+[  18.77s] clap          d=[ 66.24  23.15  36.13] rms=0.0024  raw=silence
+[  18.85s] note -    117.2 Hz  bin   10  pow 0000000198A7DBC9  SILENT
+[  18.93s] note -    70.3 Hz  bin    6  pow 00000000690F06F5  SILENT
+[  19.02s] note -    46.9 Hz  bin    4  pow 000000001618BCA4  SILENT
+[  19.02s] clap          d=[ 66.51  27.03  39.82] rms=0.0023  raw=silence
+[  19.10s] note -    46.9 Hz  bin    4  pow 0000000019B7CC48  SILENT
+[  19.18s] note -    46.9 Hz  bin    4  pow 00000000128871AD  SILENT
+[  19.28s] note -    70.3 Hz  bin    6  pow 000000000D445FD1  SILENT
+[  19.28s] clap          d=[ 64.40  26.29  39.17] rms=0.0022  raw=silence
+[  19.36s] note -    70.3 Hz  bin    6  pow 0000000166E90BD4  SILENT
+[  19.44s] note -    46.9 Hz  bin    4  pow 00000000531AEB8D  SILENT
+[  19.54s] note -    82.0 Hz  bin    7  pow 000000009C722795  SILENT
+[  19.54s] clap          d=[ 67.24  29.23  41.82] rms=0.0036  raw=silence
+[  19.62s] note -    105.5 Hz  bin    9  pow 00000001C02350C1  SILENT
+[  19.70s] note -    46.9 Hz  bin    4  pow 0000000198941545  SILENT
+[  19.79s] note -    46.9 Hz  bin    4  pow 000000006F0571F1  SILENT
+[  19.79s] silence       d=[ 70.76  35.66  49.24] rms=0.0068  raw=silence
+[  19.87s] note -    93.8 Hz  bin    8  pow 0000000054760E7A  SILENT
+[  19.95s] note -    164.1 Hz  bin   14  pow 000000007CBF1FCD  SILENT
+[  20.05s] note -    46.9 Hz  bin    4  pow 000000003B615068  SILENT
+[  20.05s] silence       d=[ 73.21  37.44  51.46] rms=0.0102  raw=silence
+[  20.13s] note -    70.3 Hz  bin    6  pow 000000001E45A831  SILENT
+[  20.21s] note -    46.9 Hz  bin    4  pow 000000003385CF84  SILENT
+[  20.30s] note -    46.9 Hz  bin    4  pow 00000000106FCA71  SILENT
+[  20.30s] silence       d=[ 74.45  36.09  50.33] rms=0.0107  raw=silence
+[  20.38s] note -    70.3 Hz  bin    6  pow 000000001D4DD5CA  SILENT
+[  20.46s] note -    128.9 Hz  bin   11  pow 0000000102C47092  SILENT
+[  20.56s] note -    386.7 Hz  bin   33  pow 0000000AD98D3201  SILENT
+[  20.56s] silence       d=[ 69.24  34.80  49.92] rms=0.0114  raw=silence
+[  20.64s] note -    398.4 Hz  bin   34  pow 00000003C27885F9  SILENT
+[  20.72s] note -    281.3 Hz  bin   24  pow 00000000AFAA88FD  SILENT
+[  20.82s] note -    58.6 Hz  bin    5  pow 000000001149DC05  SILENT
+[  20.82s] silence       d=[ 63.97  30.99  47.44] rms=0.0134  raw=unknown
+[  20.90s] note -    246.1 Hz  bin   21  pow 00000001485B1488  SILENT
+[  20.98s] note -    609.4 Hz  bin   52  pow 0000000480BEB5E8  SILENT
+[  21.07s] note -    1019.5 Hz  bin   87  pow 000000005F826B20  SILENT
+[  21.07s] unknown       d=[ 64.08  35.02  50.44] rms=0.0123  raw=unknown
+[  21.15s] note -    82.0 Hz  bin    7  pow 00000000367BCF49  SILENT
+[  21.23s] note -    421.9 Hz  bin   36  pow 00000002A95CF5A2  SILENT
+[  21.33s] note -    269.5 Hz  bin   23  pow 00000002BC46B709  SILENT
+[  21.33s] unknown       d=[ 68.80  35.87  49.94] rms=0.0135  raw=unknown
+[  21.41s] note -    164.1 Hz  bin   14  pow 00000004D6DD0064  SILENT
+[  21.49s] note -    128.9 Hz  bin   11  pow 00000000F8346D61  SILENT
+[  21.58s] note -    398.4 Hz  bin   34  pow 0000000572E96A69  SILENT
+[  21.58s] unknown       d=[ 67.23  35.10  50.16] rms=0.0140  raw=unknown
+[  21.66s] note -    93.8 Hz  bin    8  pow 0000000066F75ACA  SILENT
+[  21.74s] note -    82.0 Hz  bin    7  pow 00000000D741B4D2  SILENT
+[  21.84s] note -    257.8 Hz  bin   22  pow 000000038E85145D  SILENT
+[  21.84s] unknown       d=[ 71.68  41.22  54.30] rms=0.0131  raw=unknown
+[  21.92s] note -    70.3 Hz  bin    6  pow 000000007A8E8962  SILENT
+[  22.00s] note -    46.9 Hz  bin    4  pow 00000000A83BA479  SILENT
+[  22.10s] note -    46.9 Hz  bin    4  pow 00000000AAB3B172  SILENT
+[  22.10s] unknown       d=[ 69.43  37.35  53.86] rms=0.0149  raw=unknown
+[  22.18s] note -    82.0 Hz  bin    7  pow 00000000176118AD  SILENT
+[  22.26s] note -    82.0 Hz  bin    7  pow 0000000060F96211  SILENT
+[  22.35s] note -    58.6 Hz  bin    5  pow 0000000031285440  SILENT
+[  22.35s] unknown       d=[ 68.65  36.81  52.58] rms=0.0149  raw=unknown
+[  22.43s] note -    269.5 Hz  bin   23  pow 00000000B37D7149  SILENT
+[  22.51s] note -    128.9 Hz  bin   11  pow 000000021B0706BD  SILENT
+[  22.61s] note -    410.2 Hz  bin   35  pow 0000000FBCD004E8  SILENT
+[  22.61s] unknown       d=[ 65.78  36.79  51.61] rms=0.0129  raw=unknown
+[  22.69s] note -    246.1 Hz  bin   21  pow 000000019F09A551  SILENT
+[  22.77s] note -    398.4 Hz  bin   34  pow 0000000A475972F1  SILENT
+[  22.86s] note -    269.5 Hz  bin   23  pow 00000000F7E7A290  SILENT
+[  22.86s] unknown       d=[ 64.94  36.30  51.86] rms=0.0130  raw=unknown
+[  22.94s] note -    117.2 Hz  bin   10  pow 00000000A29EA3D4  SILENT
+[  23.02s] note -    70.3 Hz  bin    6  pow 000000001C5049F4  SILENT
+[  23.12s] note -    398.4 Hz  bin   34  pow 00000002BFC20D00  SILENT
+[  23.12s] unknown       d=[ 68.20  39.78  52.80] rms=0.0148  raw=unknown
+[  23.20s] note -    246.1 Hz  bin   21  pow 0000000118AAEE52  SILENT
+[  23.28s] note -    503.9 Hz  bin   43  pow 00000000DD79DDB9  SILENT
+[  23.38s] note -    70.3 Hz  bin    6  pow 00000000095D459A  SILENT
+[  23.38s] unknown       d=[ 75.02  38.97  50.27] rms=0.0134  raw=unknown
+[  23.46s] note -    398.4 Hz  bin   34  pow 00000003D3873042  SILENT
+[  23.54s] note -    117.2 Hz  bin   10  pow 00000000F99B27DD  SILENT
+[  23.63s] note -    585.9 Hz  bin   50  pow 0000000096198D21  SILENT
+[  23.63s] unknown       d=[ 71.17  37.23  47.66] rms=0.0124  raw=unknown
+[  23.71s] note -    152.3 Hz  bin   13  pow 00000001B27DA494  SILENT
+[  23.79s] note -    421.9 Hz  bin   36  pow 0000000089D742E4  SILENT
+[  23.89s] note -    257.8 Hz  bin   22  pow 0000000178D10128  SILENT
+[  23.89s] unknown       d=[ 69.73  31.41  42.48] rms=0.0127  raw=unknown
+[  23.97s] note -    363.3 Hz  bin   31  pow 0000000129B5C025  SILENT
+[  24.05s] note -    585.9 Hz  bin   50  pow 0000000265482E11  SILENT
+[  24.14s] note -    363.3 Hz  bin   31  pow 0000000114459E2D  SILENT
+[  24.14s] unknown       d=[ 73.77  32.20  43.25] rms=0.0117  raw=silence
+[  24.22s] note -    117.2 Hz  bin   10  pow 000000010B5CAFE5  SILENT
+[  24.30s] note -    257.8 Hz  bin   22  pow 000000012D61EDE4  SILENT
+[  24.40s] note -    246.1 Hz  bin   21  pow 00000001250782EA  SILENT
+[  24.40s] unknown       d=[ 77.22  33.92  43.93] rms=0.0132  raw=unknown
+[  24.48s] note -    246.1 Hz  bin   21  pow 0000000087BCCFD1  SILENT
+[  24.56s] note -    82.0 Hz  bin    7  pow 000000000742AD3D  SILENT
+[  24.66s] note -    46.9 Hz  bin    4  pow 00000000082FA8B4  SILENT
+[  24.66s] unknown       d=[ 73.06  28.42  44.07] rms=0.0132  raw=unknown
+[  24.74s] note -    70.3 Hz  bin    6  pow 0000000008548D20  SILENT
+[  24.82s] note -    93.8 Hz  bin    8  pow 00000000058D8240  SILENT
+[  24.91s] note -    82.0 Hz  bin    7  pow 00000000015F4AD0  SILENT
+[  24.91s] unknown       d=[ 67.35  28.19  45.43] rms=0.0117  raw=silence
+[  24.99s] note -    46.9 Hz  bin    4  pow 0000000005FA1E05  SILENT
+[  25.07s] note -    70.3 Hz  bin    6  pow 000000020FDD4851  SILENT
+[  25.17s] note -    70.3 Hz  bin    6  pow 000000008AAB2C20  SILENT
+[  25.17s] unknown       d=[ 62.55  26.24  40.98] rms=0.0127  raw=unknown
+[  25.25s] note -    70.3 Hz  bin    6  pow 0000000012F41692  SILENT
+[  25.33s] note -    70.3 Hz  bin    6  pow 000000000E6BB268  SILENT
+[  25.42s] note -    46.9 Hz  bin    4  pow 000000002823B8F4  SILENT
+[  25.42s] unknown       d=[ 68.01  22.02  34.52] rms=0.0128  raw=water_flow
+[  25.50s] note -    82.0 Hz  bin    7  pow 0000000010D5A981  SILENT
+[  25.58s] note -    46.9 Hz  bin    4  pow 0000000017066159  SILENT
+[  25.68s] note -    269.5 Hz  bin   23  pow 00000000FEBDA6C4  SILENT
+[  25.68s] water_flow    d=[ 65.84  22.64  35.41] rms=0.0124  raw=water_flow
+[  25.76s] note -    609.4 Hz  bin   52  pow 00000001F19DCF64  SILENT
+[  25.84s] note -    574.2 Hz  bin   49  pow 0000000130BB8105  SILENT
+[  25.94s] note -    117.2 Hz  bin   10  pow 0000000033EAA279  SILENT
+[  25.94s] water_flow    d=[ 56.09  27.89  42.91] rms=0.0146  raw=unknown
+[  26.02s] note -    398.4 Hz  bin   34  pow 00000001041F2329  SILENT
+[  26.10s] note -    105.5 Hz  bin    9  pow 00000000B6FB0DA4  SILENT
+[  26.19s] note -    339.8 Hz  bin   29  pow 00000000398DA5A0  SILENT
+[  26.19s] unknown       d=[ 62.07  25.98  42.86] rms=0.0142  raw=unknown
+[  26.27s] note -    117.2 Hz  bin   10  pow 00000000261FA16D  SILENT
+[  26.35s] note -    152.3 Hz  bin   13  pow 000000007E45454D  SILENT
+[  26.45s] note -    164.1 Hz  bin   14  pow 00000000B404DD94  SILENT
+[  26.45s] unknown       d=[ 67.70  27.38  44.44] rms=0.0130  raw=unknown
+[  26.53s] note -    175.8 Hz  bin   15  pow 000000001422843D  SILENT
+[  26.61s] note -    164.1 Hz  bin   14  pow 0000000021D0E27D  SILENT
+[  26.70s] note -    140.6 Hz  bin   12  pow 000000000C341B84  SILENT
+[  26.70s] unknown       d=[ 69.11  25.78  42.52] rms=0.0122  raw=unknown
+[  26.78s] note -    281.3 Hz  bin   24  pow 0000000023A89F61  SILENT
+[  26.86s] note -    70.3 Hz  bin    6  pow 0000000009E5A328  SILENT
+[  26.96s] note -    152.3 Hz  bin   13  pow 000000000EE68F3A  SILENT
+[  26.96s] unknown       d=[ 71.72  26.52  41.83] rms=0.0095  raw=silence
+[  27.04s] note -    58.6 Hz  bin    5  pow 0000000009173FE1  SILENT
+[  27.12s] note -    58.6 Hz  bin    5  pow 0000000002C7E654  SILENT
+[  27.22s] note -    46.9 Hz  bin    4  pow 00000000066D3F0A  SILENT
+[  27.22s] silence       d=[ 72.15  26.51  40.41] rms=0.0077  raw=silence
+[  27.30s] note -    46.9 Hz  bin    4  pow 0000000019EC0CDD  SILENT
+[  27.38s] note -    70.3 Hz  bin    6  pow 000000001033E3C2  SILENT
+[  27.47s] note -    58.6 Hz  bin    5  pow 00000000068884E2  SILENT
+[  27.47s] silence       d=[ 71.90  23.51  38.11] rms=0.0101  raw=silence
+[  27.55s] note -    58.6 Hz  bin    5  pow 000000000516EB9D  SILENT
+[  27.63s] note -    58.6 Hz  bin    5  pow 00000000062ECDD2  SILENT
+[  27.73s] note -    152.3 Hz  bin   13  pow 00000000C186C4E4  SILENT
+[  27.73s] silence       d=[ 73.45  21.93  37.02] rms=0.0108  raw=silence
+[  27.81s] note -    410.2 Hz  bin   35  pow 00000007DBF2BA3D  SILENT
+[  27.89s] note -    269.5 Hz  bin   23  pow 00000000370B07B4  SILENT
+[  27.98s] note -    281.3 Hz  bin   24  pow 0000000234CA7444  SILENT
+[  27.98s] silence       d=[ 60.47  23.08  39.01] rms=0.0122  raw=water_flow
+[  28.06s] note -    410.2 Hz  bin   35  pow 00000008000CEE61  SILENT
+[  28.14s] note -    421.9 Hz  bin   36  pow 000000005B6E52CA  SILENT
+[  28.24s] note -    386.7 Hz  bin   33  pow 000000031FFD1919  SILENT
+[  28.24s] silence       d=[ 60.53  25.84  42.95] rms=0.0139  raw=unknown
+[  28.32s] note -    257.8 Hz  bin   22  pow 000000032CDDBD09  SILENT
+[  28.40s] note -    246.1 Hz  bin   21  pow 00000001841F3E81  SILENT
+[  28.50s] note -    140.6 Hz  bin   12  pow 0000000033A39BA4  SILENT
+[  28.50s] unknown       d=[ 70.98  30.99  46.97] rms=0.0123  raw=unknown
+[  28.58s] note -    246.1 Hz  bin   21  pow 000000017AEF27E8  SILENT
+[  28.66s] note -    117.2 Hz  bin   10  pow 00000000AFA37DE8  SILENT
+[  28.75s] note -    363.3 Hz  bin   31  pow 000000016A347085  SILENT
+[  28.75s] unknown       d=[ 77.15  32.00  47.54] rms=0.0121  raw=unknown
+[  28.83s] note -    82.0 Hz  bin    7  pow 00000000103AF74A  SILENT
+[  28.91s] note -    398.4 Hz  bin   34  pow 00000000B18F87C5  SILENT
+[  29.01s] note -    351.6 Hz  bin   30  pow 000000007D30F690  SILENT
+[  29.01s] unknown       d=[ 74.60  31.38  48.00] rms=0.0133  raw=unknown
+[  29.09s] note -    82.0 Hz  bin    7  pow 000000000C208E95  SILENT
+[  29.17s] note -    234.4 Hz  bin   20  pow 000000001377F04A  SILENT
+[  29.26s] note -    46.9 Hz  bin    4  pow 000000000F831391  SILENT
+[  29.26s] unknown       d=[ 69.49  29.47  46.13] rms=0.0122  raw=unknown
+[  29.34s] note -    70.3 Hz  bin    6  pow 000000000942B514  SILENT
+[  29.42s] note -    46.9 Hz  bin    4  pow 00000000077D8905  SILENT
+[  29.52s] note -    46.9 Hz  bin    4  pow 0000000005A9A8B5  SILENT
+[  29.52s] unknown       d=[ 64.29  24.58  40.33] rms=0.0114  raw=silence
+[  29.60s] note -    58.6 Hz  bin    5  pow 00000000067BCB28  SILENT
+[  29.68s] note -    46.9 Hz  bin    4  pow 00000000055208C2  SILENT
+[  29.78s] note -    46.9 Hz  bin    4  pow 0000000004AE4D40  SILENT
+[  29.78s] silence       d=[ 68.19  23.37  37.83] rms=0.0098  raw=silence
+[  29.86s] note -    46.9 Hz  bin    4  pow 00000001696CE808  SILENT
+[  29.94s] note -    70.3 Hz  bin    6  pow 000000007ECC3E21  SILENT
+[  30.03s] note -    105.5 Hz  bin    9  pow 0000000004F23C59  SILENT
+[  30.03s] silence       d=[ 69.44  22.28  36.38] rms=0.0075  raw=silence
+[  30.11s] note -    70.3 Hz  bin    6  pow 000000001EB74175  SILENT
+[  30.19s] note -    70.3 Hz  bin    6  pow 000000001950DAF2  SILENT
+[  30.29s] note -    70.3 Hz  bin    6  pow 000000002051422A  SILENT
+[  30.29s] silence       d=[ 68.76  23.85  38.65] rms=0.0102  raw=silence
+[  30.37s] note -    82.0 Hz  bin    7  pow 00000000091FBD25  SILENT
+[  30.45s] note -    574.2 Hz  bin   49  pow 0000000AE08FCB28  SILENT
+[  30.54s] note -    1136.7 Hz  bin   97  pow 0000000ECC34D831  SILENT
+[  30.54s] silence       d=[ 46.37  27.49  42.03] rms=0.0126  raw=unknown
+[  30.62s] note -    398.4 Hz  bin   34  pow 0000000B999DC728  SILENT
+[  30.70s] note -    597.7 Hz  bin   51  pow 0000000B3FC7D1A8  SILENT
+[  30.80s] note -    656.3 Hz  bin   56  pow 000000010F567DC8  SILENT
+[  30.80s] unknown       d=[ 47.53  43.34  51.31] rms=0.0154  raw=unknown
+[  30.88s] note -    187.5 Hz  bin   16  pow 0000000020A91148  SILENT
+[  30.96s] note -    70.3 Hz  bin    6  pow 0000000015C8D734  SILENT
+[  31.05s] note -    82.0 Hz  bin    7  pow 000000000E3E71E2  SILENT
+[  31.06s] unknown       d=[ 51.42  41.85  49.22] rms=0.0165  raw=unknown
+[  31.14s] note -    46.9 Hz  bin    4  pow 0000000173AA2022  SILENT
+[  31.22s] note -    82.0 Hz  bin    7  pow 000000001E85E594  SILENT
+[  31.31s] note -    609.4 Hz  bin   52  pow 00000002875CB100  SILENT
+[  31.31s] unknown       d=[ 55.94  45.30  51.47] rms=0.0153  raw=unknown
+[  31.39s] note -    644.5 Hz  bin   55  pow 0000000DD73A81E1  SILENT
+[  31.47s] note -    691.4 Hz  bin   59  pow 0000000B0E951DA2  SILENT
+[  31.57s] note -    246.1 Hz  bin   21  pow 0000000106F8961A  SILENT
+[  31.57s] unknown       d=[ 53.98  39.63  44.92] rms=0.0137  raw=unknown
+[  31.65s] note -    199.2 Hz  bin   17  pow 000000002406844A  SILENT
+[  31.73s] note -    70.3 Hz  bin    6  pow 00000000088C374D  SILENT
+[  31.82s] note -    93.8 Hz  bin    8  pow 0000000006634A08  SILENT
+[  31.82s] unknown       d=[ 49.78  24.87  34.55] rms=0.0134  raw=unknown
+[  31.90s] note -    105.5 Hz  bin    9  pow 0000000002BD2550  SILENT
+[  31.98s] note -    550.8 Hz  bin   47  pow 0000000010580C29  SILENT
+[  32.08s] note -    539.1 Hz  bin   46  pow 000000047B5CD09D  SILENT
+[  32.08s] unknown       d=[ 55.92  24.57  35.33] rms=0.0128  raw=unknown
+[  32.16s] note -    621.1 Hz  bin   53  pow 00000003662682F1  SILENT
+[  32.24s] note -    644.5 Hz  bin   55  pow 0000000423A57882  SILENT
+[  32.33s] note -    457.0 Hz  bin   39  pow 00000007EC6F6E45  SILENT
+[  32.34s] unknown       d=[ 61.43  32.26  40.12] rms=0.0132  raw=unknown
+[  32.42s] note -    668.0 Hz  bin   57  pow 00000006500E8B69  SILENT
+[  32.50s] note -    210.9 Hz  bin   18  pow 000000030546CC64  SILENT
+[  32.59s] note -    210.9 Hz  bin   18  pow 0000000034936195  SILENT
+[  32.59s] unknown       d=[ 62.55  32.85  41.48] rms=0.0138  raw=unknown
+[  32.67s] note -    210.9 Hz  bin   18  pow 00000001355BBF40  SILENT
+[  32.75s] note -    386.7 Hz  bin   33  pow 000000014C9FFF44  SILENT
+[  32.85s] note -    351.6 Hz  bin   30  pow 00000002A618CD90  SILENT
+[  32.85s] unknown       d=[ 73.22  34.88  40.65] rms=0.0133  raw=unknown
+[  32.93s] note -    386.7 Hz  bin   33  pow 00000007F7541611  SILENT
+[  33.01s] note -    210.9 Hz  bin   18  pow 000000033839F14A  SILENT
+[  33.10s] note -    164.1 Hz  bin   14  pow 00000000436F8FA4  SILENT
+[  33.10s] unknown       d=[ 76.70  34.81  39.63] rms=0.0138  raw=unknown
+[  33.18s] note -    58.6 Hz  bin    5  pow 00000000089B8FE5  SILENT
+[  33.26s] note -    46.9 Hz  bin    4  pow 0000000009E61FD2  SILENT
+[  33.36s] note -    58.6 Hz  bin    5  pow 000000000CCEA31A  SILENT
+[  33.36s] unknown       d=[ 64.44  27.47  38.96] rms=0.0135  raw=unknown
+[  33.44s] note -    70.3 Hz  bin    6  pow 0000000014FFEB29  SILENT
+[  33.52s] note -    70.3 Hz  bin    6  pow 0000000016860755  SILENT
+[  33.61s] note -    93.8 Hz  bin    8  pow 000000000716F581  SILENT
+[  33.62s] unknown       d=[ 57.61  23.53  38.70] rms=0.0119  raw=silence
+[  33.70s] note -    93.8 Hz  bin    8  pow 000000001330CF2A  SILENT
+[  33.77s] note -    550.8 Hz  bin   47  pow 000000002730B65A  SILENT
+[  33.87s] note -    386.7 Hz  bin   33  pow 00000004C57D4F79  SILENT
+[  33.87s] silence       d=[ 56.87  18.59  34.05] rms=0.0118  raw=silence
+[  33.95s] note -    609.4 Hz  bin   52  pow 00000006C92FCA64  SILENT
+[  34.03s] note -    621.1 Hz  bin   53  pow 00000008840494E9  SILENT
+[  34.13s] note -    644.5 Hz  bin   55  pow 0000000277186069  SILENT
+[  34.13s] silence       d=[ 51.66  23.53  36.88] rms=0.0133  raw=water_flow
+[  34.21s] note -    656.3 Hz  bin   56  pow 00000002C6F39465  SILENT
+[  34.29s] note -    199.2 Hz  bin   17  pow 0000000042EA7445  SILENT
+[  34.38s] note -    82.0 Hz  bin    7  pow 0000000029EE2212  SILENT
+[  34.38s] silence       d=[ 56.71  27.30  39.23] rms=0.0124  raw=unknown
+[  34.46s] note -    82.0 Hz  bin    7  pow 000000000650E302  SILENT
+[  34.54s] note -    70.3 Hz  bin    6  pow 000000030865A5ED  SILENT
+[  34.64s] note -    70.3 Hz  bin    6  pow 00000001ABA210E4  SILENT
+[  34.64s] unknown       d=[ 56.03  31.67  43.68] rms=0.0125  raw=unknown
+[  34.72s] note -    70.3 Hz  bin    6  pow 000000009A3B9345  SILENT
+[  34.80s] note -    46.9 Hz  bin    4  pow 000000000FD28A32  SILENT
+[  34.90s] note -    375.0 Hz  bin   32  pow 000000004C99BCE9  SILENT
+[  34.90s] unknown       d=[ 53.84  27.29  40.96] rms=0.0117  raw=silence
+[  34.98s] note -    386.7 Hz  bin   33  pow 0000000226D328C2  SILENT
+[  35.06s] note -    175.8 Hz  bin   15  pow 00000000281A35A4  SILENT
+[  35.15s] note -    70.3 Hz  bin    6  pow 00000000180F8854  SILENT
+[  35.15s] silence       d=[ 62.62  25.29  41.47] rms=0.0116  raw=silence
+[  35.23s] note -    93.8 Hz  bin    8  pow 000000001B289150  SILENT
+[  35.31s] note -    46.9 Hz  bin    4  pow 000000000B994B15  SILENT
+[  35.41s] note A#5  914.1 Hz  bin   78  pow 0000009795CB1401
+[  35.41s] silence       d=[ 49.93  25.70  40.50] rms=0.0161  raw=unknown
+[  35.44s] DIR lag -09.42 ang -57.5 pk 0.431 OK  sub
+[  35.49s] note A5   890.6 Hz  bin   76  pow 0000001DECE0DA99
+[  35.57s] note -    855.5 Hz  bin   73  pow 000000003E0ACF7D  SILENT
+[  35.66s] note -    70.3 Hz  bin    6  pow 00000000135784EA  SILENT
+[  35.66s] unknown       d=[ 46.15  30.78  40.04] rms=0.0188  raw=unknown
+[  35.74s] note -    82.0 Hz  bin    7  pow 0000000029214140  SILENT
+[  35.82s] note -    58.6 Hz  bin    5  pow 000000000BDDB7E2  SILENT
+[  35.92s] note -    82.0 Hz  bin    7  pow 000000000E323AA8  SILENT
+[  35.92s] unknown       d=[ 41.16  27.39  37.10] rms=0.0177  raw=unknown
+[  36.00s] note -    82.0 Hz  bin    7  pow 000000001E7D56DA  SILENT
+[  36.08s] note -    70.3 Hz  bin    6  pow 0000000005727751  SILENT
+[  36.18s] note -    70.3 Hz  bin    6  pow 0000000035058F1D  SILENT
+[  36.18s] unknown       d=[ 40.98  26.67  36.73] rms=0.0170  raw=unknown
+[  36.26s] note -    70.3 Hz  bin    6  pow 00000000542C0A75  SILENT
+[  36.34s] note -    70.3 Hz  bin    6  pow 000000001E0C0E11  SILENT
+[  36.43s] note -    82.0 Hz  bin    7  pow 000000000F00E3F9  SILENT
+[  36.43s] unknown       d=[ 66.08  18.59  33.75] rms=0.0100  raw=silence
+[  36.51s] note -    82.0 Hz  bin    7  pow 000000001B351842  SILENT
+[  36.59s] note -    70.3 Hz  bin    6  pow 000000000E1108F5  SILENT
+[  36.69s] note -    70.3 Hz  bin    6  pow 000000001232FFC2  SILENT
+[  36.69s] silence       d=[ 74.84  23.83  39.13] rms=0.0091  raw=silence
+[  36.77s] note -    70.3 Hz  bin    6  pow 000000000B71302D  SILENT
+[  36.85s] note -    984.4 Hz  bin   84  pow 00000016B5FB40C2  SILENT
+[  36.94s] note D#5  609.4 Hz  bin   52  pow 000001200AF096FD
+[  36.94s] silence       d=[ 44.25  26.14  40.87] rms=0.0166  raw=unknown
+[  36.98s] DIR lag -09.14 ang -54.6 pk 0.359 OK  sub
+[  37.02s] note C#5  562.5 Hz  bin   48  pow 000000CB2E68E922
+[  37.06s] DIR lag -08.11 ang -46.5 pk 0.413 AMB sub
+[  37.10s] note C5   515.6 Hz  bin   44  pow 00000172FC3ABE64
+[  37.13s] DIR lag -01.31 ang -06.7 pk 0.662 OK  sub
+[  37.20s] note B4   480.5 Hz  bin   41  pow 00000034E8CC7184
+[  37.20s] unknown       d=[ 53.39  38.23  47.09] rms=0.0232  raw=unknown
+[  37.28s] note -    902.3 Hz  bin   77  pow 00000002BB08A611  SILENT
+[  37.36s] note -    457.0 Hz  bin   39  pow 00000000F9CD9B31  SILENT
+[  37.46s] note -    70.3 Hz  bin    6  pow 0000000026854420  SILENT
+[  37.46s] unknown       d=[ 52.88  38.49  47.49] rms=0.0232  raw=unknown
+[  37.54s] note -    984.4 Hz  bin   84  pow 00000006D312E574  SILENT
+[  37.62s] note D5   585.9 Hz  bin   50  pow 0000001FAB2F6925
+[  37.71s] note D5   597.7 Hz  bin   51  pow 000000ED6E0D7339
+[  37.71s] unknown       d=[ 57.14  38.61  45.23] rms=0.0241  raw=unknown
+[  37.74s] DIR lag -01.46 ang -07.4 pk 0.695 OK  sub
+[  37.79s] note D5   585.9 Hz  bin   50  pow 00000090FAD8C3FA
+[  37.82s] DIR lag -09.70 ang -59.9 pk 0.808 OK  sub
+[  37.87s] note C#5  550.8 Hz  bin   47  pow 000000F47BBA6BF1
+[  37.90s] DIR lag +01.39 ang +07.1 pk 0.809 OK  sub
+[  37.97s] note B4   503.9 Hz  bin   43  pow 0000001BFF6B4BC5
+[  37.97s] unknown       d=[ 68.87  30.16  41.35] rms=0.0209  raw=unknown
+[  38.05s] note -    421.9 Hz  bin   36  pow 00000004D07AFBB1  SILENT
+[  38.13s] note -    398.4 Hz  bin   34  pow 00000000263A8B6A  SILENT
+[  38.22s] note -    316.4 Hz  bin   27  pow 0000000067BEE9E2  SILENT
+[  38.22s] unknown       d=[ 63.38  26.38  38.65] rms=0.0172  raw=unknown
+[  38.30s] note -    293.0 Hz  bin   25  pow 00000005322175B5  SILENT
+[  38.38s] note -    375.0 Hz  bin   32  pow 0000000D49FB01A2  SILENT
+[  38.48s] note -    398.4 Hz  bin   34  pow 00000004D60998F1  SILENT
+[  38.48s] unknown       d=[ 57.45  38.41  46.66] rms=0.0188  raw=unknown
+[  38.56s] note F#4  375.0 Hz  bin   32  pow 0000001DF7180492
+[  38.64s] note -    375.0 Hz  bin   32  pow 0000000C2C425184  SILENT
+[  38.74s] note -    363.3 Hz  bin   31  pow 0000000855B0F2A9  SILENT
+[  38.74s] unknown       d=[ 62.03  44.31  47.14] rms=0.0168  raw=unknown
+[  38.82s] note -    375.0 Hz  bin   32  pow 0000000C6010D915  SILENT
+[  38.90s] note F#4  363.3 Hz  bin   31  pow 00000029DB6E009D
+[  38.99s] note C6   1054.7 Hz  bin   90  pow 000001C4440CCEF5
+[  38.99s] unknown       d=[ 74.09  45.92  43.39] rms=0.0185  raw=paper_crumble
+[  39.02s] DIR lag -09.04 ang -54.0 pk 0.487 AMB sub
+[  39.07s] note C#6  1136.7 Hz  bin   97  pow 000001B7F5A1A611
+[  39.10s] DIR lag +00.58 ang +02.9 pk 0.616 AMB sub
+[  39.15s] note D5   574.2 Hz  bin   49  pow 000002F129EA6371
+[  39.18s] DIR lag +12.00 ang  ---- pk 0.659 AMB sub
+[  39.25s] note C#6  1136.7 Hz  bin   97  pow 000001D5071E3975
+[  39.25s] unknown       d=[ 87.05  54.90  49.14] rms=0.0298  raw=unknown
+[  39.28s] DIR lag -12.00 ang  ---- pk 0.546 INV sub
+[  39.33s] note B5   1007.8 Hz  bin   86  pow 0000001BD9027FE8
+[  39.36s] DIR lag +02.00 ang +10.3 pk 0.711 AMB sub
+[  39.41s] note -    140.6 Hz  bin   12  pow 000000052E0F0048  SILENT
+[  39.50s] note -    351.6 Hz  bin   30  pow 00000001553D1840  SILENT
+[  39.50s] unknown       d=[ 82.18  54.39  53.03] rms=0.0308  raw=unknown
+[  39.58s] note -    386.7 Hz  bin   33  pow 000000059CE538D2  SILENT
+[  39.66s] note C5   527.3 Hz  bin   45  pow 0000001A206D5265
+[  39.76s] note D5   585.9 Hz  bin   50  pow 00000027220172E9
+[  39.76s] unknown       d=[ 70.82  55.58  59.05] rms=0.0302  raw=unknown
+[  39.84s] note D5   574.2 Hz  bin   49  pow 00000061FC5C6719
+[  39.87s] DIR lag +12.00 ang  ---- pk 0.524 INV sub
+[  39.92s] note D5   574.2 Hz  bin   49  pow 000000D6969AD8BA
+[  39.95s] DIR lag +12.09 ang  ---- pk 0.658 AMB sub
+[  40.01s] note C#5  550.8 Hz  bin   47  pow 0000007D2C1B8CA1
+[  40.02s] unknown       d=[ 66.47  46.32  54.93] rms=0.0269  raw=unknown
+[  40.05s] DIR lag -05.94 ang -32.0 pk 0.705 OK  sub
+[  40.10s] note -    527.3 Hz  bin   45  pow 0000000728A02D20  SILENT
+[  40.18s] note -    70.3 Hz  bin    6  pow 00000000180D6F64  SILENT
+[  40.27s] note -    222.7 Hz  bin   19  pow 00000000278BF084  SILENT
+[  40.27s] unknown       d=[ 62.32  34.88  46.66] rms=0.0156  raw=unknown
+[  40.35s] note -    70.3 Hz  bin    6  pow 000000000D5D6205  SILENT
+[  40.43s] note -    152.3 Hz  bin   13  pow 000000007E9902D2  SILENT
+[  40.53s] note -    58.6 Hz  bin    5  pow 000000000C3A3039  SILENT
+[  40.53s] unknown       d=[ 62.38  30.32  43.19] rms=0.0150  raw=unknown
+[  40.61s] note -    363.3 Hz  bin   31  pow 00000000433C9DF5  SILENT
+[  40.69s] note -    503.9 Hz  bin   43  pow 00000001DE6E98A5  SILENT
+[  40.78s] note -    503.9 Hz  bin   43  pow 00000003BBFD854A  SILENT
+[  40.78s] unknown       d=[ 62.83  30.40  44.81] rms=0.0137  raw=unknown
+[  40.86s] note -    152.3 Hz  bin   13  pow 00000000190EDB7A  SILENT
+[  40.94s] note -    70.3 Hz  bin    6  pow 000000001A7CC94A  SILENT
+[  41.04s] note -    58.6 Hz  bin    5  pow 0000000018BCC159  SILENT
+[  41.04s] unknown       d=[ 60.18  19.04  36.19] rms=0.0095  raw=silence
+[  41.12s] note -    46.9 Hz  bin    4  pow 0000000005D03B3A  SILENT
+[  41.20s] note -    70.3 Hz  bin    6  pow 000000000BFB549D  SILENT
+[  41.30s] note -    421.9 Hz  bin   36  pow 00000000444D1E28  SILENT
+[  41.30s] silence       d=[ 58.89  18.35  34.63] rms=0.0107  raw=silence
+[  41.38s] note C#5  539.1 Hz  bin   46  pow 0000002C748A8E0A
+[  41.46s] note D5   597.7 Hz  bin   51  pow 0000002339EB93DD
+[  41.49s] DIR lag +00.70 ang +03.5 pk 0.603 OK  sub
+[  41.55s] note -    632.8 Hz  bin   54  pow 0000000D1641C382  SILENT
+[  41.55s] silence       d=[ 57.30  22.12  34.68] rms=0.0150  raw=water_flow
+[  41.58s] DIR lag -01.84 ang -09.3 pk 0.710 OK  sub
+[  41.63s] note -    691.4 Hz  bin   59  pow 0000001858D7BC69  SILENT
+[  41.71s] note F#5  750.0 Hz  bin   64  pow 0000002DA2752A68
+[  41.74s] DIR lag -03.29 ang -17.2 pk 0.717 OK  sub
+[  41.81s] note -    785.2 Hz  bin   67  pow 000000153E11B5DD  SILENT
+[  41.81s] water_flow    d=[ 65.31  21.75  35.51] rms=0.0167  raw=water_flow
+[  41.89s] note G5   796.9 Hz  bin   68  pow 0000003C4DA76862
+[  41.97s] note G#5  808.6 Hz  bin   69  pow 00000099F101AA2D
+[  42.00s] DIR lag -04.21 ang -22.0 pk 0.558 OUT sub
+[  42.06s] note G#5  820.3 Hz  bin   70  pow 00000061B078AF61
+[  42.06s] water_flow    d=[ 71.56  27.51  40.87] rms=0.0176  raw=unknown
+[  42.09s] DIR lag -06.63 ang -36.3 pk 0.283 OUT sub
+[  42.14s] note -    832.0 Hz  bin   71  pow 00000011AE240629  SILENT
+[  42.22s] note G#5  820.3 Hz  bin   70  pow 000000937CD41A24
+[  42.25s] DIR lag -06.96 ang -38.3 pk 0.771 OK  sub
+[  42.32s] note G#5  808.6 Hz  bin   69  pow 00000061F03B5581
+[  42.32s] unknown       d=[ 75.74  28.08  39.17] rms=0.0187  raw=unknown
+[  42.35s] DIR lag +02.13 ang +10.9 pk 0.733 OK  sub
+[  42.40s] note -    785.2 Hz  bin   67  pow 0000001543E1CDF9  SILENT
+[  42.48s] note -    761.7 Hz  bin   65  pow 00000004459D61F1  SILENT
+[  42.58s] note F#5  738.3 Hz  bin   63  pow 0000001D09BEE50D
+[  42.58s] unknown       d=[ 70.68  29.83  36.22] rms=0.0179  raw=unknown
+[  42.66s] note -    714.8 Hz  bin   61  pow 000000105B5B0D04  SILENT
+[  42.74s] note -    703.1 Hz  bin   60  pow 000000053ABAC57D  SILENT
+[  42.83s] note -    679.7 Hz  bin   58  pow 000000078C6490E5  SILENT
+[  42.83s] unknown       d=[ 68.42  29.78  36.32] rms=0.0164  raw=unknown
+[  42.91s] note -    656.3 Hz  bin   56  pow 0000000FD92F0028  SILENT
+[  42.99s] note D#5  621.1 Hz  bin   53  pow 0000003756BB9C15
+[  43.09s] note D5   597.7 Hz  bin   51  pow 0000001BFFADD652
+[  43.09s] unknown       d=[ 59.12  39.39  40.49] rms=0.0167  raw=unknown
+[  43.17s] note -    574.2 Hz  bin   49  pow 0000000398F17964  SILENT
+[  43.25s] note -    550.8 Hz  bin   47  pow 00000009968D5748  SILENT
+[  43.34s] note -    515.6 Hz  bin   44  pow 00000004D2F678E2  SILENT
+[  43.34s] unknown       d=[ 60.04  45.39  40.65] rms=0.0162  raw=paper_crumble
+[  43.42s] note -    492.2 Hz  bin   42  pow 000000010E5E4504  SILENT
+[  43.50s] note -    468.8 Hz  bin   40  pow 0000000021941C74  SILENT
+[  43.60s] note -    433.6 Hz  bin   37  pow 00000000A4F8F459  SILENT
+[  43.60s] paper_crumble d=[ 58.84  42.20  39.67] rms=0.0159  raw=paper_crumble
+[  43.68s] note -    410.2 Hz  bin   35  pow 0000000283EACCE4  SILENT
+[  43.76s] note -    386.7 Hz  bin   33  pow 000000016354B014  SILENT
+[  43.85s] note -    363.3 Hz  bin   31  pow 000000027C429C4D  SILENT
+[  43.86s] paper_crumble d=[ 56.53  37.52  37.75] rms=0.0156  raw=unknown
+[  43.93s] note -    339.8 Hz  bin   29  pow 0000000072EEA86D  SILENT
+[  44.02s] note -    70.3 Hz  bin    6  pow 0000000017AEB75A  SILENT
+[  44.11s] note -    70.3 Hz  bin    6  pow 000000000989C1FA  SILENT
+[  44.11s] unknown       d=[ 54.17  28.60  37.52] rms=0.0148  raw=unknown
+[  44.19s] note -    70.3 Hz  bin    6  pow 000000001E48C6C1  SILENT
+[  44.27s] note -    93.8 Hz  bin    8  pow 0000000005E2E4F2  SILENT
+[  44.37s] note -    46.9 Hz  bin    4  pow 0000000006A88152  SILENT
+[  44.37s] unknown       d=[ 55.68  22.83  37.38] rms=0.0129  raw=water_flow
+[  44.45s] note -    70.3 Hz  bin    6  pow 000000000FFD4A65  SILENT
+[  44.53s] note -    105.5 Hz  bin    9  pow 0000000006F354C8  SILENT
+[  44.62s] note -    70.3 Hz  bin    6  pow 000000000EA0D409  SILENT
+[  44.62s] unknown       d=[ 68.03  18.92  34.90] rms=0.0117  raw=silence
+[  44.70s] note -    70.3 Hz  bin    6  pow 0000000007661311  SILENT
+[  44.78s] note -    70.3 Hz  bin    6  pow 000000001A437192  SILENT
+[  44.88s] note -    128.9 Hz  bin   11  pow 000000006300B2F2  SILENT
+[  44.88s] water_flow    d=[ 71.11  16.01  31.37] rms=0.0135  raw=water_flow
+[  44.96s] note -    515.6 Hz  bin   44  pow 00000003726750A4  SILENT
+[  45.04s] note -    8168.0 Hz  bin  697  pow 00000000129B5E32  SILENT
+[  45.13s] note -    140.6 Hz  bin   12  pow 0000000147D2F154  SILENT
+[  45.14s] water_flow    d=[ 52.43  16.72  30.09] rms=0.0127  raw=water_flow
+[  45.22s] note -    398.4 Hz  bin   34  pow 0000000705826C40  SILENT
+[  45.30s] note -    152.3 Hz  bin   13  pow 00000002B6DA5D49  SILENT
+[  45.39s] note -    550.8 Hz  bin   47  pow 00000003C948F715  SILENT
+[  45.39s] water_flow    d=[ 52.27  30.65  40.21] rms=0.0133  raw=unknown
+[  45.47s] note -    339.8 Hz  bin   29  pow 000000020C75C9C1  SILENT
+[  45.55s] note -    8953.1 Hz  bin  764  pow 000000001E0D1314  SILENT
+[  45.65s] note -    105.5 Hz  bin    9  pow 00000001AFAE7C10  SILENT
+[  45.65s] unknown       d=[ 63.80  36.89  42.77] rms=0.0129  raw=unknown
+[  45.73s] note -    105.5 Hz  bin    9  pow 0000000153662128  SILENT
+[  45.81s] note -    105.5 Hz  bin    9  pow 0000000017550140  SILENT
+[  45.90s] note -    58.6 Hz  bin    5  pow 00000000061F3F85  SILENT
+[  45.90s] unknown       d=[ 58.95  35.53  47.28] rms=0.0118  raw=silence
+[  45.98s] note -    70.3 Hz  bin    6  pow 000000000EE863DD  SILENT
+[  46.06s] note -    70.3 Hz  bin    6  pow 00000000060E8FC9  SILENT
+[  46.16s] note -    82.0 Hz  bin    7  pow 000000001736CDF2  SILENT
+[  46.16s] silence       d=[ 55.57  27.34  44.32] rms=0.0100  raw=silence
+[  46.24s] note -    46.9 Hz  bin    4  pow 000000000688068A  SILENT
+[  46.32s] note -    46.9 Hz  bin    4  pow 0000000002F10BDA  SILENT
+[  46.42s] note -    3539.1 Hz  bin  302  pow 0000000026FFB505  SILENT
+[  46.42s] silence       d=[ 59.01  20.64  34.51] rms=0.0106  raw=silence
+[  46.49s] note -    585.9 Hz  bin   50  pow 000000003B3F5021  SILENT
+[  46.58s] note -    1113.3 Hz  bin   95  pow 000000020D8C02C1  SILENT
+[  46.67s] note -    515.6 Hz  bin   44  pow 0000000AC14EF8CA  SILENT
+[  46.67s] silence       d=[ 54.38  20.86  33.43] rms=0.0139  raw=water_flow
+[  46.75s] note D#5  621.1 Hz  bin   53  pow 00000019B0855290
+[  46.83s] note F#6  1464.8 Hz  bin  125  pow 000000201E8FE715
+[  46.93s] note -    1488.3 Hz  bin  127  pow 0000000061FD0E8D  SILENT
+[  46.93s] silence       d=[ 54.99  37.26  39.78] rms=0.0173  raw=unknown
+[  47.01s] note -    70.3 Hz  bin    6  pow 00000000191B7E34  SILENT
+[  47.09s] note -    3105.5 Hz  bin  265  pow 000000000885D1C9  SILENT
+[  47.18s] note -    2953.1 Hz  bin  252  pow 000000013BE90554  SILENT
+[  47.18s] silence       d=[ 57.32  39.82  36.12] rms=0.0174  raw=paper_crumble
+[  47.26s] note -    46.9 Hz  bin    4  pow 0000000057F7DB15  SILENT
+[  47.34s] note -    82.0 Hz  bin    7  pow 000000002C6ED9D1  SILENT
+[  47.44s] note -    3503.9 Hz  bin  299  pow 000000057B35084D  SILENT
+[  47.44s] paper_crumble d=[ 52.01  41.48  33.95] rms=0.0186  raw=paper_crumble
+[  47.52s] note -    70.3 Hz  bin    6  pow 00000000240FF5AD  SILENT
+[  47.60s] note -    58.6 Hz  bin    5  pow 000000000FC03AC1  SILENT
+[  47.69s] note -    3199.2 Hz  bin  273  pow 000000008D8AA835  SILENT
+[  47.70s] paper_crumble d=[ 46.31  34.13  32.78] rms=0.0176  raw=paper_crumble
+[  47.77s] note -    3750.0 Hz  bin  320  pow 000000001E50A84D  SILENT
+[  47.86s] note -    58.6 Hz  bin    5  pow 000000001D50E481  SILENT
+[  47.95s] note -    58.6 Hz  bin    5  pow 000000000615B25A  SILENT
+[  47.95s] paper_crumble d=[ 53.54  30.07  33.88] rms=0.0141  raw=unknown
+[  48.03s] note -    3269.5 Hz  bin  279  pow 00000001D0E4C29A  SILENT
+[  48.11s] note -    82.0 Hz  bin    7  pow 0000000005E863DA  SILENT
+[  48.21s] note -    82.0 Hz  bin    7  pow 00000000063CE0E9  SILENT
+[  48.21s] unknown       d=[ 57.73  29.59  33.48] rms=0.0129  raw=unknown
+[  48.29s] note -    3246.1 Hz  bin  277  pow 000000004AB4FE19  SILENT
+[  48.37s] note -    4148.4 Hz  bin  354  pow 0000000017FF0F89  SILENT
+[  48.46s] note -    70.3 Hz  bin    6  pow 000000000BC357C8  SILENT
+[  48.46s] unknown       d=[ 60.93  28.81  34.59] rms=0.0131  raw=unknown
+[  48.54s] note -    93.8 Hz  bin    8  pow 0000000006AC3A85  SILENT
+[  48.62s] note -    3011.7 Hz  bin  257  pow 00000000580AFE3A  SILENT
+[  48.72s] note -    5671.9 Hz  bin  484  pow 000000000676B564  SILENT
+[  48.72s] unknown       d=[ 61.99  26.06  33.90] rms=0.0121  raw=unknown
+[  48.80s] note -    70.3 Hz  bin    6  pow 000000001CF41DF5  SILENT
+[  48.88s] note -    70.3 Hz  bin    6  pow 000000001F2F0512  SILENT
+[  48.97s] note -    82.0 Hz  bin    7  pow 0000000016840ADA  SILENT
+[  48.98s] unknown       d=[ 62.20  21.90  33.90] rms=0.0111  raw=silence
+[  49.05s] note -    70.3 Hz  bin    6  pow 0000000003993334  SILENT
+[  49.13s] note -    70.3 Hz  bin    6  pow 00000000137D4A45  SILENT
+[  49.23s] note -    70.3 Hz  bin    6  pow 0000000007344AE5  SILENT
+[  49.23s] silence       d=[ 65.12  22.04  35.92] rms=0.0094  raw=silence
+[  49.31s] note -    58.6 Hz  bin    5  pow 000000000B1CC16D  SILENT
+[  49.39s] note -    105.5 Hz  bin    9  pow 0000000182656F01  SILENT
+[  49.49s] note -    152.3 Hz  bin   13  pow 00000001DD3EE552  SILENT
+[  49.49s] silence       d=[ 62.64  18.97  32.77] rms=0.0064  raw=silence
+[  49.57s] note -    550.8 Hz  bin   47  pow 00000000B4335AF1  SILENT
+[  49.65s] note -    70.3 Hz  bin    6  pow 000000000AF9B1CA  SILENT
+[  49.74s] note -    46.9 Hz  bin    4  pow 0000000006914672  SILENT
+[  49.74s] silence       d=[ 66.28  19.50  35.76] rms=0.0068  raw=silence
+[  49.82s] note -    70.3 Hz  bin    6  pow 0000000006B922F2  SILENT
+[  49.90s] note -    46.9 Hz  bin    4  pow 000000000392F6B9  SILENT
+[  50.00s] note -    58.6 Hz  bin    5  pow 0000000001AAC6E2  SILENT
+[  50.00s] silence       d=[ 65.83  20.84  37.10] rms=0.0106  raw=silence
+[  50.08s] note -    82.0 Hz  bin    7  pow 00000000091528B1  SILENT
+[  50.16s] note -    351.6 Hz  bin   30  pow 0000000842291F09  SILENT
+[  50.25s] note -    152.3 Hz  bin   13  pow 00000005B023E8C1  SILENT
+[  50.26s] silence       d=[ 59.05  22.16  39.22] rms=0.0134  raw=water_flow
+[  50.33s] note -    164.1 Hz  bin   14  pow 00000000FFB8AFA5  SILENT
+[  50.42s] note -    339.8 Hz  bin   29  pow 00000000DCBB43C4  SILENT
+[  50.51s] note -    339.8 Hz  bin   29  pow 0000000433382768  SILENT
+[  50.51s] silence       d=[ 60.04  24.78  42.54] rms=0.0138  raw=unknown
+[  50.59s] note -    58.6 Hz  bin    5  pow 000000001371ACDD  SILENT
+[  50.67s] note -    152.3 Hz  bin   13  pow 000000025DD12C7A  SILENT
+[  50.77s] note -    550.8 Hz  bin   47  pow 0000000943A04EED  SILENT
+[  50.77s] unknown       d=[ 65.77  29.63  46.03] rms=0.0148  raw=unknown
+[  50.85s] note -    539.1 Hz  bin   46  pow 0000000915ADD139  SILENT
+[  50.93s] note -    269.5 Hz  bin   23  pow 000000001C6241CD  SILENT
+[  51.02s] note -    82.0 Hz  bin    7  pow 0000000004C410A1  SILENT
+[  51.02s] unknown       d=[ 75.51  31.01  45.59] rms=0.0134  raw=unknown
+[  51.10s] note -    70.3 Hz  bin    6  pow 00000000054B00A1  SILENT
+[  51.18s] note -    70.3 Hz  bin    6  pow 0000000008602E4D  SILENT
+[  51.28s] note -    351.6 Hz  bin   30  pow 000000000B26C220  SILENT
+[  51.28s] unknown       d=[ 68.56  29.87  47.62] rms=0.0097  raw=silence
+[  51.36s] note -    468.8 Hz  bin   40  pow 0000000076E10AB1  SILENT
+[  51.44s] note -    140.6 Hz  bin   12  pow 00000003CFE58179  SILENT
+[  51.53s] note -    550.8 Hz  bin   47  pow 0000000D4D7B2F02  SILENT
+[  51.54s] silence       d=[ 61.80  32.69  48.28] rms=0.0090  raw=silence
+[  51.61s] note -    515.6 Hz  bin   44  pow 0000000609D7EC51  SILENT
+[  51.70s] note -    539.1 Hz  bin   46  pow 000000064A430B69  SILENT
+[  51.79s] note -    1488.3 Hz  bin  127  pow 000000110B6032E8  SILENT
+[  51.79s] silence       d=[ 52.98  34.19  44.85] rms=0.0125  raw=unknown
+[  51.87s] note -    668.0 Hz  bin   57  pow 0000000A73B5FA84  SILENT
+[  51.95s] note -    668.0 Hz  bin   57  pow 000000002463D528  SILENT
+[  52.05s] note -    93.8 Hz  bin    8  pow 0000000004C7ABDD  SILENT
+[  52.05s] unknown       d=[ 53.53  36.24  44.31] rms=0.0133  raw=unknown
+[  52.13s] note -    82.0 Hz  bin    7  pow 000000000EDCED22  SILENT
+[  52.21s] note -    70.3 Hz  bin    6  pow 0000000006B9AF61  SILENT
+[  52.30s] note -    152.3 Hz  bin   13  pow 00000002315282E9  SILENT
+[  52.30s] unknown       d=[ 54.71  36.95  43.68] rms=0.0136  raw=unknown
+[  52.38s] note -    140.6 Hz  bin   12  pow 000000020BE95202  SILENT
+[  52.46s] note -    140.6 Hz  bin   12  pow 000000059605CD41  SILENT
+[  52.56s] note -    46.9 Hz  bin    4  pow 000000002AB43241  SILENT
+[  52.56s] unknown       d=[ 49.58  33.48  41.06] rms=0.0130  raw=unknown
+[  52.64s] note -    140.6 Hz  bin   12  pow 000000018FD5CB71  SILENT
+[  52.72s] note -    269.5 Hz  bin   23  pow 00000006142947CA  SILENT
+[  52.81s] note -    269.5 Hz  bin   23  pow 0000000440567C4A  SILENT
+[  52.82s] unknown       d=[ 55.60  30.47  45.01] rms=0.0115  raw=silence
+[  52.89s] note -    269.5 Hz  bin   23  pow 00000002C926FBB2  SILENT
+[  52.98s] note -    257.8 Hz  bin   22  pow 000000005906DA99  SILENT
+[  53.07s] note -    93.8 Hz  bin    8  pow 0000000025718AC4  SILENT
+[  53.07s] silence       d=[ 65.50  31.73  47.45] rms=0.0118  raw=silence
+[  53.15s] note -    140.6 Hz  bin   12  pow 00000000B588A89D  SILENT
+[  53.23s] note -    515.6 Hz  bin   44  pow 0000000D7F68DD6D  SILENT
+[  53.33s] note -    527.3 Hz  bin   45  pow 00000003DA06FC10  SILENT
+[  53.33s] silence       d=[ 71.63  33.37  49.29] rms=0.0129  raw=unknown
+[  53.41s] note -    597.7 Hz  bin   51  pow 0000000302D393F2  SILENT
+[  53.49s] note -    140.6 Hz  bin   12  pow 000000017FBF45A0  SILENT
+[  53.58s] note -    128.9 Hz  bin   11  pow 00000002C0B84A21  SILENT
+[  53.58s] unknown       d=[ 76.62  36.56  49.04] rms=0.0148  raw=unknown
+[  53.66s] note -    515.6 Hz  bin   44  pow 00000009332D564D  SILENT
+[  53.74s] note -    515.6 Hz  bin   44  pow 00000008639D3E7D  SILENT
+[  53.84s] note -    503.9 Hz  bin   43  pow 0000000041EAE0E2  SILENT
+[  53.84s] unknown       d=[ 77.86  37.27  50.17] rms=0.0130  raw=unknown
+[  53.92s] note -    82.0 Hz  bin    7  pow 00000000B454A241  SILENT
+[  54.00s] note -    257.8 Hz  bin   22  pow 0000000141532F6A  SILENT
+[  54.09s] note -    128.9 Hz  bin   11  pow 00000001356AC735  SILENT
+[  54.10s] unknown       d=[ 80.29  36.96  49.13] rms=0.0125  raw=unknown
+[  54.18s] note -    515.6 Hz  bin   44  pow 000000004E58DD0D  SILENT
+[  54.26s] note -    140.6 Hz  bin   12  pow 00000000D63664AD  SILENT
+[  54.35s] note -    70.3 Hz  bin    6  pow 000000001D619488  SILENT
+[  54.35s] unknown       d=[ 76.20  35.28  48.92] rms=0.0117  raw=silence
+[  54.43s] note -    117.2 Hz  bin   10  pow 00000000ADC8C7E9  SILENT
+[  54.51s] note -    128.9 Hz  bin   11  pow 00000000863172FD  SILENT
+[  54.61s] note -    117.2 Hz  bin   10  pow 00000000072C21A4  SILENT
+[  54.61s] silence       d=[ 73.85  31.01  48.85] rms=0.0113  raw=silence
+[  54.69s] note -    70.3 Hz  bin    6  pow 000000000F73B665  SILENT
+[  54.77s] note -    152.3 Hz  bin   13  pow 0000000020A71D34  SILENT
+[  54.86s] note -    5765.6 Hz  bin  492  pow 000000053B9CF0B4  SILENT
+[  54.86s] silence       d=[ 57.23  27.91  44.42] rms=0.0129  raw=unknown
+[  54.94s] note -    46.9 Hz  bin    4  pow 00000000046D9AD9  SILENT
+[  55.02s] note -    93.8 Hz  bin    8  pow 00000000029F63D5  SILENT
+[  55.12s] note -    82.0 Hz  bin    7  pow 0000000010D9F6C9  SILENT
+[  55.12s] unknown       d=[ 53.90  24.28  38.25] rms=0.0135  raw=unknown
+[  55.20s] note -    5765.6 Hz  bin  492  pow 0000000092061E50  SILENT
+[  55.28s] note -    58.6 Hz  bin    5  pow 00000000109BDC08  SILENT
+[  55.37s] note -    70.3 Hz  bin    6  pow 000000000E95C60D  SILENT
+[  55.38s] unknown       d=[ 55.22  25.03  35.56] rms=0.0149  raw=unknown
+[  55.45s] note -    70.3 Hz  bin    6  pow 000000001588BFFD  SILENT
+[  55.53s] note -    3152.3 Hz  bin  269  pow 000000021032DDF4  SILENT
+[  55.63s] note -    46.9 Hz  bin    4  pow 00000000094CCC2A  SILENT
+[  55.63s] unknown       d=[ 55.72  29.68  34.68] rms=0.0158  raw=unknown
+[  55.71s] note -    58.6 Hz  bin    5  pow 0000000017470350  SILENT
+[  55.79s] note -    70.3 Hz  bin    6  pow 00000000086D5010  SILENT
+[  55.89s] note -    8027.3 Hz  bin  685  pow 00000001F588E129  SILENT
+[  55.89s] unknown       d=[ 57.21  29.03  36.45] rms=0.0139  raw=unknown
+[  55.97s] note -    597.7 Hz  bin   51  pow 0000000B7E0CCDA0  SILENT
+[  56.05s] note -    492.2 Hz  bin   42  pow 0000000522EB65F4  SILENT
+[  56.14s] note -    375.0 Hz  bin   32  pow 000000026DE9B252  SILENT
+[  56.14s] unknown       d=[ 43.30  31.11  38.50] rms=0.0148  raw=unknown
+[  56.22s] note -    398.4 Hz  bin   34  pow 0000000A1F8E142D  SILENT
+[  56.30s] note -    375.0 Hz  bin   32  pow 0000000451F67F11  SILENT
+[  56.40s] note -    363.3 Hz  bin   31  pow 000000121A9236EA  SILENT
+[  56.40s] unknown       d=[ 50.60  47.61  43.87] rms=0.0159  raw=paper_crumble
+[  56.48s] note -    164.1 Hz  bin   14  pow 00000002F414A572  SILENT
+[  56.56s] note D5   597.7 Hz  bin   51  pow 000000383117D309
+[  56.59s] DIR lag -10.12 ang -64.7 pk 0.500 OK  sub
+[  56.66s] note -    152.3 Hz  bin   13  pow 000000071EEDDA8A  SILENT
+[  56.66s] unknown       d=[ 64.77  50.88  47.55] rms=0.0155  raw=unknown
+[  56.74s] note -    339.8 Hz  bin   29  pow 000000086B0615C1  SILENT
+[  56.81s] note C5   515.6 Hz  bin   44  pow 00000050E9A6F5F1
+[  56.85s] DIR lag -01.65 ang -08.3 pk 0.389 OK  sub
+[  56.91s] note -    515.6 Hz  bin   44  pow 000000056EC672D5  SILENT
+[  56.91s] unknown       d=[ 78.01  47.50  44.70] rms=0.0157  raw=unknown
+[  56.99s] note -    152.3 Hz  bin   13  pow 00000007E7405A71  SILENT
+[  57.07s] note -    527.3 Hz  bin   45  pow 000000002596E73A  SILENT
+[  57.17s] note D#5  632.8 Hz  bin   54  pow 00000059AFCB64E9
+[  57.17s] unknown       d=[ 76.90  46.47  44.44] rms=0.0167  raw=paper_crumble
+[  57.20s] DIR lag -00.75 ang -03.8 pk 0.743 OK  sub
+[  57.25s] note -    621.1 Hz  bin   53  pow 00000002F98DCC39  SILENT
+[  57.33s] note -    152.3 Hz  bin   13  pow 00000003A09EE2C1  SILENT
+[  57.42s] note -    19816.4 Hz  bin 1691  pow 00000001F5F453D5  SILENT
+[  57.42s] paper_crumble d=[ 81.40  47.26  43.61] rms=0.0165  raw=paper_crumble
+[  57.50s] note -    18023.4 Hz  bin 1538  pow 00000005C068EC7D  SILENT
+[  57.58s] note -    515.6 Hz  bin   44  pow 0000001026A85E6D  SILENT
+[  57.68s] note -    527.3 Hz  bin   45  pow 000000028CF7D0FD  SILENT
+[  57.68s] paper_crumble d=[ 89.38  62.02  50.84] rms=0.0181  raw=unknown
+[  57.76s] note -    105.5 Hz  bin    9  pow 0000000033F9E1BA  SILENT
+[  57.84s] note -    58.6 Hz  bin    5  pow 000000000C640FE4  SILENT
+[  57.93s] note -    58.6 Hz  bin    5  pow 000000000ED204AA  SILENT
+[  57.94s] unknown       d=[ 70.95  60.24  50.92] rms=0.0175  raw=unknown
+[  58.01s] note -    656.3 Hz  bin   56  pow 0000000276144CC2  SILENT
+[  58.09s] note -    363.3 Hz  bin   31  pow 000000029287C8F2  SILENT
+[  58.19s] note -    386.7 Hz  bin   33  pow 0000000FB19552D4  SILENT
+[  58.19s] unknown       d=[ 64.17  57.19  48.65] rms=0.0178  raw=unknown
+[  58.27s] note -    386.7 Hz  bin   33  pow 00000000AD11377D  SILENT
+[  58.35s] note -    433.6 Hz  bin   37  pow 0000000708926D68  SILENT
+[  58.45s] note -    70.3 Hz  bin    6  pow 000000002F22DE82  SILENT
+[  58.45s] unknown       d=[ 49.27  46.24  46.38] rms=0.0166  raw=unknown
+[  58.53s] note -    398.4 Hz  bin   34  pow 0000000E80BE9431  SILENT
+[  58.61s] note -    386.7 Hz  bin   33  pow 0000000C65498102  SILENT
+[  58.70s] note -    386.7 Hz  bin   33  pow 0000000884E7BC52  SILENT
+[  58.70s] unknown       d=[ 55.82  31.83  41.60] rms=0.0148  raw=unknown
+[  58.78s] note -    6820.3 Hz  bin  582  pow 00000000160916A4  SILENT
+[  58.86s] note -    328.1 Hz  bin   28  pow 000000004D317D4D  SILENT
+[  58.96s] note -    304.7 Hz  bin   26  pow 000000002569534A  SILENT
+[  58.96s] unknown       d=[ 55.82  30.33  40.08] rms=0.0137  raw=unknown
+[  59.04s] note -    58.6 Hz  bin    5  pow 000000000E519781  SILENT
+[  59.12s] note -    58.6 Hz  bin    5  pow 00000000134FFD89  SILENT
+[  59.21s] note -    46.9 Hz  bin    4  pow 000000001104FABD  SILENT
+[  59.22s] unknown       d=[ 51.60  24.41  36.68] rms=0.0103  raw=silence
+[  59.30s] note -    58.6 Hz  bin    5  pow 000000000652C4CA  SILENT
+[  59.38s] note -    46.9 Hz  bin    4  pow 0000000015475E6A  SILENT
+[  59.47s] note -    46.9 Hz  bin    4  pow 000000000741E0D1  SILENT
+[  59.47s] silence       d=[ 48.86  17.34  32.35] rms=0.0073  raw=silence
+[  59.55s] note -    58.6 Hz  bin    5  pow 0000000019F9D1E8  SILENT
+[  59.63s] note -    152.3 Hz  bin   13  pow 000000083B31D340  SILENT
+[  59.73s] note -    105.5 Hz  bin    9  pow 000000007EA25011  SILENT
+[  59.73s] silence       d=[ 53.82  16.51  31.49] rms=0.0102  raw=silence
+[  59.81s] note -    58.6 Hz  bin    5  pow 000000001ADB3B90  SILENT
+[  59.89s] note -    46.9 Hz  bin    4  pow 00000000076C46DA  SILENT
+[  59.98s] note -    339.8 Hz  bin   29  pow 00000004036737CA  SILENT
+[  59.98s] silence       d=[ 53.12  19.40  32.02] rms=0.0115  raw=silence
+[  60.06s] note -    70.3 Hz  bin    6  pow 00000000E0BAA13A  SILENT
+[  60.14s] note -    164.1 Hz  bin   14  pow 000000003F981085  SILENT
+[  60.24s] note -    632.8 Hz  bin   54  pow 000000017A6C91A9  SILENT
+[  60.24s] silence       d=[ 55.47  26.76  37.91] rms=0.0137  raw=unknown
+[  60.32s] note -    152.3 Hz  bin   13  pow 00000001DB0FAC14  SILENT
+[  60.40s] note -    609.4 Hz  bin   52  pow 000000030F2C33E1  SILENT
+[  60.49s] note -    609.4 Hz  bin   52  pow 00000002664A7891  SILENT
+[  60.50s] unknown       d=[ 67.49  34.81  45.17] rms=0.0147  raw=unknown
+[  60.57s] note -    70.3 Hz  bin    6  pow 0000000017B6F5A9  SILENT
+[  60.65s] note -    70.3 Hz  bin    6  pow 000000001D713FF9  SILENT
+[  60.75s] note -    234.4 Hz  bin   20  pow 0000000368FA65B1  SILENT
+[  60.75s] unknown       d=[ 66.55  32.48  44.95] rms=0.0123  raw=unknown
+[  60.83s] note -    234.4 Hz  bin   20  pow 000000002C9AAB89  SILENT
+[  60.91s] note -    58.6 Hz  bin    5  pow 000000002CE3F3BA  SILENT
+[  61.01s] note -    468.8 Hz  bin   40  pow 0000000222E387ED  SILENT
+[  61.01s] unknown       d=[ 67.43  31.03  44.03] rms=0.0122  raw=unknown
+[  61.09s] note -    105.5 Hz  bin    9  pow 000000004E34F29D  SILENT
+[  61.17s] note -    363.3 Hz  bin   31  pow 0000000581458AF9  SILENT
+[  61.26s] note -    480.5 Hz  bin   41  pow 000000036B4C8CB9  SILENT
+[  61.26s] unknown       d=[ 66.60  35.45  45.95] rms=0.0122  raw=unknown
+[  61.34s] note -    105.5 Hz  bin    9  pow 00000003777C9349  SILENT
+[  61.42s] note -    93.8 Hz  bin    8  pow 0000000270FF8E6A  SILENT
+[  61.52s] note -    152.3 Hz  bin   13  pow 0000000147452C28  SILENT
+[  61.52s] unknown       d=[ 70.36  40.25  49.56] rms=0.0122  raw=unknown
+[  61.60s] note -    140.6 Hz  bin   12  pow 00000008584B678D  SILENT
+[  61.68s] note -    140.6 Hz  bin   12  pow 00000005061D84A0  SILENT
+[  61.77s] note -    597.7 Hz  bin   51  pow 0000000B10093694  SILENT
+[  61.78s] unknown       d=[ 80.94  46.47  54.01] rms=0.0133  raw=unknown
+[  61.85s] note -    140.6 Hz  bin   12  pow 000000014D17859A  SILENT
+[  61.93s] note -    93.8 Hz  bin    8  pow 0000000072030545  SILENT
+[  62.03s] note -    93.8 Hz  bin    8  pow 0000000107DEE2C4  SILENT
+[  62.03s] unknown       d=[ 85.05  49.83  57.73] rms=0.0138  raw=unknown
+[  62.11s] note -    152.3 Hz  bin   13  pow 000000097533BDC2  SILENT
+[  62.19s] note -    1160.2 Hz  bin   99  pow 00000001838B91AD  SILENT
+[  62.29s] note -    609.4 Hz  bin   52  pow 0000000623A4B51D  SILENT
+[  62.29s] unknown       d=[ 89.09  50.01  60.11] rms=0.0129  raw=unknown
+[  62.37s] note -    621.1 Hz  bin   53  pow 0000000DD69940B5  SILENT
+[  62.45s] note -    164.1 Hz  bin   14  pow 000000000F55834A  SILENT
+[  62.54s] note -    351.6 Hz  bin   30  pow 000000015C98CDA9  SILENT
+[  62.54s] unknown       d=[ 80.22  46.54  56.90] rms=0.0146  raw=unknown
+[  62.62s] note -    527.3 Hz  bin   45  pow 00000001214A966D  SILENT
+[  62.70s] note -    152.3 Hz  bin   13  pow 00000008222E342D  SILENT
+[  62.80s] note -    152.3 Hz  bin   13  pow 000000090745C144  SILENT
+[  62.80s] unknown       d=[ 73.48  42.63  51.20] rms=0.0150  raw=unknown
+[  62.88s] note -    257.8 Hz  bin   22  pow 000000030AF819A9  SILENT
+[  62.96s] note -    58.6 Hz  bin    5  pow 00000000E61B64A4  SILENT
+[  63.05s] note C#5  550.8 Hz  bin   47  pow 0000001D4690E41A
+[  63.06s] unknown       d=[ 74.96  41.34  48.59] rms=0.0134  raw=unknown
+[  63.14s] note -    269.5 Hz  bin   23  pow 000000006D2E406D  SILENT
+[  63.21s] note -    152.3 Hz  bin   13  pow 00000000C2C99FC1  SILENT
+[  63.31s] note -    539.1 Hz  bin   46  pow 00000010CADD1A49  SILENT
+[  63.31s] unknown       d=[ 73.74  39.09  45.73] rms=0.0141  raw=unknown
+[  63.39s] note -    93.8 Hz  bin    8  pow 0000000040A693A1  SILENT
+[  63.47s] note -    70.3 Hz  bin    6  pow 0000000036C1732A  SILENT
+[  63.57s] note -    70.3 Hz  bin    6  pow 0000000006D8EFBD  SILENT
+[  63.57s] unknown       d=[ 65.98  38.00  47.82] rms=0.0137  raw=unknown
+[  63.65s] note -    351.6 Hz  bin   30  pow 0000000D1E9FC919  SILENT
+[  63.73s] note -    140.6 Hz  bin   12  pow 00000004D31147B2  SILENT
+[  63.82s] note -    269.5 Hz  bin   23  pow 00000000B62DB6F4  SILENT
+[  63.82s] unknown       d=[ 63.03  35.02  47.10] rms=0.0127  raw=unknown
+[  63.90s] note -    152.3 Hz  bin   13  pow 00000000224D7582  SILENT
+[  63.98s] note -    5332.0 Hz  bin  455  pow 00000000FB39AA25  SILENT
+[  64.08s] note -    4886.7 Hz  bin  417  pow 000000022C5E4459  SILENT
+[  64.08s] unknown       d=[ 55.93  32.77  39.83] rms=0.0132  raw=unknown
+[  64.16s] note -    5015.6 Hz  bin  428  pow 00000000F4725D48  SILENT
+[  64.24s] note -    93.8 Hz  bin    8  pow 0000000079817B9A  SILENT
+[  64.33s] note -    70.3 Hz  bin    6  pow 000000010CC841C5  SILENT
+[  64.34s] unknown       d=[ 55.00  32.77  32.23] rms=0.0122  raw=paper_crumble
+[  64.41s] note -    58.6 Hz  bin    5  pow 000000000C2FFF09  SILENT
+[  64.49s] note -    93.8 Hz  bin    8  pow 000000000B911234  SILENT
+[  64.59s] note -    597.7 Hz  bin   51  pow 00000001EA2776E1  SILENT
+[  64.59s] unknown       d=[ 55.29  32.96  32.72] rms=0.0118  raw=silence
+[  64.67s] note -    93.8 Hz  bin    8  pow 000000002D162C31  SILENT
+[  64.75s] note -    93.8 Hz  bin    8  pow 00000000312F38E9  SILENT
+[  64.85s] note -    105.5 Hz  bin    9  pow 000000003A9A250D  SILENT
+[  64.85s] silence       d=[ 51.76  29.16  30.67] rms=0.0114  raw=silence
+[  64.93s] note -    70.3 Hz  bin    6  pow 00000000223A2484  SILENT
+[  65.01s] note -    222.7 Hz  bin   19  pow 0000000087992C80  SILENT
+[  65.10s] note -    70.3 Hz  bin    6  pow 0000000098548BDA  SILENT
+[  65.10s] silence       d=[ 58.67  24.65  36.56] rms=0.0112  raw=silence
+[  65.18s] note -    1359.4 Hz  bin  116  pow 000000005E88B450  SILENT
+[  65.26s] note -    1687.5 Hz  bin  144  pow 0000000050370C49  SILENT
+[  65.36s] note -    527.3 Hz  bin   45  pow 00000000D8182B12  SILENT
+[  65.36s] silence       d=[ 53.79  35.01  41.78] rms=0.0136  raw=unknown
+[  65.44s] note -    152.3 Hz  bin   13  pow 00000000BF11F7E8  SILENT
+[  65.52s] note -    597.7 Hz  bin   51  pow 00000005E216CCA0  SILENT
+[  65.61s] note -    140.6 Hz  bin   12  pow 000000035C2EFAD5  SILENT
+[  65.62s] unknown       d=[ 55.69  39.43  44.39] rms=0.0142  raw=unknown
+[  65.70s] note -    597.7 Hz  bin   51  pow 000000043AE642B4  SILENT
+[  65.77s] note -    152.3 Hz  bin   13  pow 00000001506DA302  SILENT
+[  65.87s] note -    140.6 Hz  bin   12  pow 00000003C69A1465  SILENT
