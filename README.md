@@ -192,3 +192,16 @@ Sub-READMEs worth reading: [`fpga/merged/MERGED_README.md`](code/5_sound_recogni
 - **P3 (learning a new sound on the board)** was dropped from the project scope.
 - Vivado project folders and the Python virtualenv are **not** committed; the Tcl scripts and
   `pip install` regenerate them.
+
+---
+
+## License
+
+Code (Python, Verilog, Tcl, build scripts) is released under the
+**[MIT License](LICENSE)** — © 2026 Team 12, EE2000 Signal Processing, IIT Hyderabad.
+
+The report (`fpr-12.pdf`), the figures and the audio recordings under `data/`, `data_board/`,
+`test_board/` and `board_tests/` are shared under
+**[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**.
+
+If you are taking this course: please read it, don't submit it.
